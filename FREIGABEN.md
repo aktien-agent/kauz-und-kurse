@@ -5,4 +5,4 @@ Nur freigegebene Folgen dürfen veröffentlicht werden. Ändern sich Zahlen oder
 | Folge | Format | Status |
 |---|---|---|
 | 2026-12-26-lang-zinsen | lang | freigegeben am 26.12.2026, noch nicht veröffentlicht |
-| 2026-12-26-tagesgeld | Short | Freigabe offen |
+| 2026-12-26-tagesgeld | Short | freigegeben am 26.12.2026, noch nicht veröffentlicht |
