@@ -14,7 +14,7 @@ Aus einem Skript (JSON) wird eine fertige, geprüfte Folge im Hochformat.
 3. Skript schreiben, `folge.py` ausführen, Standbilder mit `node bild.js bau/NAME --vorschau` ansehen.
 4. Veröffentlichen nur nach den Regeln, die der Kanalbetreiber festgelegt hat (anfangs: einzeln freigeben).
 
-## Aufbau (61,5 bis 95 Sekunden, 23 bis 28 Sätze)
+## Aufbau (40 bis 95 Sekunden, so lang wie der Inhalt trägt)
 1. Frage, die den Zuschauer selbst betrifft. Kein Gruß, kein Logo-Vorspann.
 2. Die überraschende Zahl, dann ihr Gegenstück.
 3. Rechenbeispiel in Euro.
@@ -26,11 +26,11 @@ Aus einem Skript (JSON) wird eine fertige, geprüfte Folge im Hochformat.
 Kurze Sätze, du-Ansprache, etwa alle zwei Sekunden eine neue Einstellung. Keine Kauf- oder Verkaufsempfehlungen, politisch neutral, bei Leid und Krieg keine Witze.
 
 ## Vergütung: was jede Folge erfüllen muss
-- Mindestens 61,5 Sekunden (TikTok vergütet erst ab 1 Minute), Hochformat 1080 x 1920, keine fremden Clips, Bilder oder Musik.
+- Kanal ist vorerst nur YouTube. Shorts im Hochformat 1080 x 1920, keine fremden Clips, Bilder oder Musik.
 - **Eigener Mehrwert:** eine eigene Rechnung, ein Vergleich oder eine klare Einordnung. Nie nur Meldungen vorlesen.
 - **Spürbar anders als die letzten fünf Folgen:** anderes Thema, anderer Einstieg, andere Szenenfolge. Musik und Farbfolge wechseln automatisch. YouTube wertet gleichförmige KI-Serien als Spam.
-- KI-Kennzeichnung bei beiden Plattformen einschalten (steht in beitrag.json).
-- Klasse vor Masse: zwei gute Folgen pro Woche.
+- KI-Kennzeichnung einschalten (steht in beitrag.json).
+- Klasse vor Masse: höchstens drei Shorts und ein langes Video pro Woche. Shorts bringen neue Zuschauer, lange Videos die Wiedergabestunden.
 
 ## Szenen
 | szene | Felder |
