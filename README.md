@@ -47,5 +47,27 @@ Kurze Sätze, du-Ansprache, etwa alle zwei Sekunden eine neue Einstellung. Keine
 Alle: `text` (gesprochen), `ton` (gut, schlecht, neutral), `fakt` (Pflicht, sobald eine Zahl vorkommt).
 Zahlen spricht das System selbst aus. Ordnungszahlen und Sonderfälle: `23.|dreiundzwanzigsten`, Leerzeichen als `_`.
 
+## Lange Videos (Querformat, einmal pro Woche)
+Gleicher Befehl, das Skript enthält `"format": "lang"`. Muster: `folgen/2026-12-26-lang-zinsen.json`.
+
+- **Aufbau:** `kapitel` statt `saetze`. Das erste Kapitel ohne `titel` ist der Einstieg (Frage, überraschende Zahl, Versprechen), danach mindestens drei Kapitel mit `titel` ohne Zahlen. Die Kapiteltafeln entstehen automatisch. Letzte Szene ist immer `abspann`: Sie hält 14 Sekunden Platz für die YouTube-Endkarte.
+- **Länge:** 3 bis 15 Minuten, jedes Kapitel mindestens 10 Sekunden. So lang, wie der Inhalt trägt, nie strecken.
+- **Beschreibung:** `{KAPITEL}` wird durch die Zeitmarken ersetzt.
+- **Titelbild:** `titelbild: {zeilen: [Frage, große Zahl], mimik, ton, fakt}` ergibt titelbild.jpg mit 1280 x 720.
+- **Themen:** bevorzugt Fragen, nach denen Leute auch in Monaten noch suchen. Steuer- und Rechtsangaben nur mit amtlicher Quelle.
+- `pfeil` (auf, ab) nur setzen, wenn sich etwas wirklich bewegt. `ton` gibt nur die Farbe.
+- `mimik` in jeder Szene setzen, der Kauz ist immer im Bild.
+
+| zusätzliche szene | Felder |
+|---|---|
+| rechnung | titel, posten: [{text, betrag, wert}], letzter Posten mit `ergebnis: true`; die Summe wird nachgerechnet |
+| liste | titel, punkte, haken (true: grüne Häkchen, sonst Nummern) |
+| tabelle | titel, zeilen: [[Name, Stand, Veränderung]], höchstens 5 |
+| abspann | nur am Ende |
+
+Zeilen nach und nach einblenden: dieselbe Szene wiederholen, `bis` hochzählen, ab der zweiten `weiter: true`.
+
+Die Endkarte (nächstes Video, Abo-Knopf) legt man in YouTube Studio über den Rahmen rechts im Abspann.
+
 ## Lizenzen
 Stimme: Supertonic 3 (Supertone Inc.), OpenRAIL-M: gewerblich nutzbar, künstliche Stimme muss erkennbar sein. Musik, Geräusche und Zeichnungen sind selbst erzeugt.

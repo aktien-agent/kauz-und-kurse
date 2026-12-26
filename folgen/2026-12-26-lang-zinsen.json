@@ -1,0 +1,1072 @@
+{
+ "format": "lang",
+ "datum": "2026-12-26",
+ "titel": "Tagesgeld: Was von deinen Zinsen wirklich übrig bleibt",
+ "titelbild": {
+  "zeilen": [
+   "Was bleibt übrig?",
+   "−36 €"
+  ],
+  "mimik": "schock",
+  "ton": "schlecht",
+  "fakt": "r4"
+ },
+ "beschreibung": "10.000 € auf dem Tagesgeldkonto, 224 € Zinsen: Wie viel bleibt nach Steuer und steigenden Preisen? Der Kauz rechnet Schritt für Schritt vor und zeigt drei Handgriffe für dein eigenes Konto.\n\n{KAPITEL}\n\nQuellen: Tagesgeldvergleich.net (1.12.2026), Destatis (November 2026), § 20 und § 32d EStG, § 4 SolzG, BaFin. Rechenbeispiele: eigene Rechnung, ohne Kirchensteuer, Zins und Preisanstieg ein Jahr unverändert.\n\nMit KI erstellt, Stimme synthetisch. Allgemeine Information, keine Anlageberatung und keine Steuerberatung.",
+ "tags": [
+  "Tagesgeld",
+  "Zinsen",
+  "Freistellungsauftrag",
+  "Inflation",
+  "Einlagensicherung",
+  "Sparen",
+  "Geld einfach erklärt"
+ ],
+ "fakten": [
+  {
+   "id": "tg",
+   "aussage": "Durchschnitt Tagesgeld 2,24 %, gerundet 2,2",
+   "kernzahl": true,
+   "stand": "2026-12-01",
+   "quelle": "Tagesgeldvergleich.net",
+   "url": "https://www.tagesgeldvergleich.net/statistiken/zinsentwicklung-tagesgeld-monatsvergleich.html",
+   "zweitquelle": "https://www.netz-trends.de/tagesgeld-zinsen-hoch-dezember-2026/"
+  },
+  {
+   "id": "inf",
+   "aussage": "Inflation Deutschland November 2,6 %, Oktober 2,8 %",
+   "kernzahl": true,
+   "amtlich": true,
+   "stand": "2026-12-10",
+   "quelle": "Destatis",
+   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html"
+  },
+  {
+   "id": "ezb",
+   "aussage": "Einlagenzins 2,75 % ab 23. Dezember 2026",
+   "kernzahl": true,
+   "amtlich": true,
+   "stand": "2026-12-17",
+   "quelle": "EZB",
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+  },
+  {
+   "id": "top",
+   "aussage": "Top 5 Tagesgeld im Schnitt 4,21 %, rund 4",
+   "kernzahl": true,
+   "stand": "2026-12-01",
+   "quelle": "Tagesgeldvergleich.net",
+   "url": "https://www.tagesgeldvergleich.net/statistiken/zinsentwicklung-tagesgeld-monatsvergleich.html",
+   "zweitquelle": "https://www.netz-trends.de/tagesgeld-zinsen-hoch-dezember-2026/"
+  },
+  {
+   "id": "r1",
+   "aussage": "10.000 € zu 2,24 % ergeben 224 € Zinsen im Jahr",
+   "stand": "2026-12-26",
+   "quelle": "Eigene Rechnung",
+   "url": "https://www.tagesgeldvergleich.net/statistiken/zinsentwicklung-tagesgeld-monatsvergleich.html"
+  },
+  {
+   "id": "pausch",
+   "aussage": "Sparer-Pauschbetrag 1.000 € für Alleinstehende, 2.000 € für zusammen veranlagte Paare",
+   "kernzahl": true,
+   "amtlich": true,
+   "stand": "2026-12-26",
+   "quelle": "§ 20 EStG",
+   "url": "https://www.gesetze-im-internet.de/estg/__20.html"
+  },
+  {
+   "id": "abg",
+   "aussage": "Abgeltungsteuer 25 Prozent, plus Solidaritätszuschlag 5,5 Prozent darauf, zusammen 26,375 %, rund 26 Prozent, ohne Kirchensteuer",
+   "kernzahl": true,
+   "amtlich": true,
+   "stand": "2026-12-26",
+   "quelle": "§ 32d EStG, § 4 SolzG",
+   "url": "https://www.gesetze-im-internet.de/estg/__32d.html",
+   "zweitquelle": "https://www.etl.de/aktuelles/sparer-pauschbetrag-richtig-nutzen-2027/"
+  },
+  {
+   "id": "r2",
+   "aussage": "224 € mal 26,375 % = 59 € Steuer, es bleiben 165 €",
+   "stand": "2026-12-26",
+   "quelle": "Eigene Rechnung",
+   "url": "https://www.gesetze-im-internet.de/estg/__32d.html"
+  },
+  {
+   "id": "r3",
+   "aussage": "1.000 € geteilt durch 2,24 % = rund 44.600 €",
+   "stand": "2026-12-26",
+   "quelle": "Eigene Rechnung",
+   "url": "https://www.tagesgeldvergleich.net/statistiken/zinsentwicklung-tagesgeld-monatsvergleich.html"
+  },
+  {
+   "id": "r4",
+   "aussage": "2,6 % von 10.000 € sind 260 €. 224 € minus 260 € = -36 €. Mit Steuerabzug: 224 € minus 59 € minus 260 € = -95 €",
+   "stand": "2026-12-26",
+   "quelle": "Eigene Rechnung",
+   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html"
+  },
+  {
+   "id": "r5",
+   "aussage": "10.000 € zu 4,21 % ergeben 421 €. 421 € minus 260 € = 161 €",
+   "stand": "2026-12-26",
+   "quelle": "Eigene Rechnung",
+   "url": "https://www.tagesgeldvergleich.net/statistiken/zinsentwicklung-tagesgeld-monatsvergleich.html"
+  },
+  {
+   "id": "sich",
+   "aussage": "Gesetzliche Einlagensicherung 100.000 € pro Kunde und Bank",
+   "kernzahl": true,
+   "amtlich": true,
+   "stand": "2026-12-26",
+   "quelle": "BaFin",
+   "url": "https://www.bafin.de/DE/verbraucherinnen-verbraucher/themen-finanzprodukte/geldanlage/spareinlagen/tagesgeld/tagesgeld.html"
+  }
+ ],
+ "kapitel": [
+  {
+   "saetze": [
+    [
+     {
+      "text": "Du hast 10.000 Euro auf dem Tagesgeldkonto.",
+      "szene": "symbol",
+      "symbol": "geld",
+      "titel": "10.000 € gespart",
+      "mimik": "froh",
+      "fakt": "r1"
+     }
+    ],
+    [
+     {
+      "text": "Deine Bank schreibt dir 224 Euro Zinsen gut.",
+      "szene": "zahl",
+      "wert": "224 €",
+      "label": "Zinsen in einem Jahr",
+      "fakt": "r1",
+      "ton": "gut",
+      "mimik": "froh"
+     }
+    ],
+    [
+     {
+      "text": "Klingt gut.",
+      "szene": "kauz",
+      "mimik": "froh",
+      "nah": true
+     },
+     {
+      "text": "Aber wie viel davon bleibt dir wirklich?",
+      "szene": "kauz",
+      "mimik": "skepsis",
+      "titel": "Was bleibt wirklich übrig?"
+     }
+    ],
+    [
+     {
+      "text": "Die Antwort überrascht viele.",
+      "szene": "kauz",
+      "mimik": "schock"
+     },
+     {
+      "text": "Am Ende kann sogar ein Minus stehen.",
+      "szene": "zahl",
+      "wert": "−36 €",
+      "label": "nach Zinsen und Preisen",
+      "fakt": "r4",
+      "ton": "schlecht",
+      "mimik": "schock",
+      "pfeil": "ab"
+     }
+    ],
+    [
+     {
+      "text": "Wir rechnen das jetzt Schritt für Schritt durch.",
+      "szene": "kauz",
+      "mimik": "froh",
+      "titel": "Schritt für Schritt"
+     }
+    ],
+    [
+     {
+      "text": "Und am Ende zeige ich dir drei Handgriffe, mit denen du dein eigenes Konto prüfst.",
+      "szene": "kauz",
+      "mimik": "froh",
+      "geste": "brille",
+      "titel": "Drei Handgriffe für dein Konto"
+     }
+    ]
+   ]
+  },
+  {
+   "titel": "Was die Bank dir zahlt",
+   "saetze": [
+    [
+     {
+      "text": "Tagesgeld ist einfach erklärt.",
+      "szene": "symbol",
+      "symbol": "muenze",
+      "titel": "Tagesgeld",
+      "mimik": "froh"
+     },
+     {
+      "text": "Du kommst jeden Tag an dein Geld, und die Bank zahlt dir Zinsen.",
+      "szene": "kauz",
+      "mimik": "froh",
+      "titel": "Jeden Tag verfügbar"
+     }
+    ],
+    [
+     {
+      "text": "Der Haken:",
+      "szene": "kauz",
+      "mimik": "skepsis",
+      "nah": true
+     },
+     {
+      "text": "Die Bank kann den Zins jederzeit ändern.",
+      "szene": "karte",
+      "zeilen": [
+       "Der Haken:",
+       "Zins ist nicht fest"
+      ],
+      "mimik": "skepsis"
+     }
+    ],
+    [
+     {
+      "text": "Im Schnitt gibt es gerade 2,24 Prozent.",
+      "szene": "zahl",
+      "wert": "2,24 %",
+      "label": "Tagesgeld im Schnitt",
+      "fakt": "tg",
+      "ton": "neutral",
+      "mimik": "skepsis"
+     }
+    ],
+    [
+     {
+      "text": "Die besten fünf Angebote liegen bei 4,21 Prozent.",
+      "szene": "zahl",
+      "wert": "4,21 %",
+      "label": "Schnitt der besten fünf",
+      "fakt": "top",
+      "ton": "gut",
+      "mimik": "froh"
+     }
+    ],
+    [
+     {
+      "text": "Das ist fast doppelt so viel.",
+      "szene": "balken",
+      "titel": "Der Unterschied",
+      "werte": [
+       {
+        "label": "Durchschnitt",
+        "wert": 2.24,
+        "text": "2,24 %",
+        "ton": "neutral"
+       },
+       {
+        "label": "Beste fünf",
+        "wert": 4.21,
+        "text": "4,21 %",
+        "ton": "gut"
+       }
+      ],
+      "fakt": [
+       "tg",
+       "top"
+      ],
+      "mimik": "schock"
+     }
+    ],
+    [
+     {
+      "text": "Aber Vorsicht:",
+      "szene": "kauz",
+      "mimik": "skepsis",
+      "nah": true
+     },
+     {
+      "text": "Solche Zinsen gelten oft nur für neue Kunden und nur für einige Monate.",
+      "szene": "karte",
+      "zeilen": [
+       "Oft nur für Neukunden",
+       "und nur auf Zeit"
+      ],
+      "mimik": "skepsis"
+     }
+    ],
+    [
+     {
+      "text": "Wir rechnen deshalb mit dem Durchschnitt.",
+      "szene": "symbol",
+      "symbol": "bank",
+      "titel": "Unser Beispiel",
+      "mimik": "froh"
+     },
+     {
+      "text": "Aus 10.000 Euro werden so 224 Euro Zinsen.",
+      "szene": "zahl",
+      "wert": "224 €",
+      "label": "aus 10.000 € in einem Jahr",
+      "fakt": "r1",
+      "ton": "gut",
+      "mimik": "froh"
+     }
+    ]
+   ]
+  },
+  {
+   "titel": "Was der Staat nimmt",
+   "saetze": [
+    [
+     {
+      "text": "Auf Zinsen zahlst du Steuern.",
+      "szene": "kauz",
+      "mimik": "sorge",
+      "titel": "Zinsen kosten Steuern"
+     },
+     {
+      "text": "Zusammen mit dem Solidaritätszuschlag sind das rund 26 Prozent.",
+      "szene": "zahl",
+      "wert": "≈ 26 %",
+      "label": "Steuer auf Zinsen, ohne Kirchensteuer",
+      "fakt": "abg",
+      "ton": "neutral",
+      "mimik": "sorge"
+     }
+    ],
+    [
+     {
+      "text": "Die gute Nachricht:",
+      "szene": "kauz",
+      "mimik": "froh",
+      "nah": true
+     },
+     {
+      "text": "Die ersten 1.000 Euro im Jahr sind steuerfrei.",
+      "szene": "zahl",
+      "wert": "1.000 €",
+      "label": "steuerfrei pro Person und Jahr",
+      "fakt": "pausch",
+      "ton": "gut",
+      "mimik": "froh"
+     }
+    ],
+    [
+     {
+      "text": "Für Paare, die gemeinsam ihre Steuer erklären, sind es 2.000 Euro.",
+      "szene": "zahl",
+      "wert": "2.000 €",
+      "label": "für zusammen veranlagte Paare",
+      "fakt": "pausch",
+      "ton": "gut",
+      "mimik": "froh"
+     }
+    ],
+    [
+     {
+      "text": "Aber das klappt nicht von allein.",
+      "szene": "kauz",
+      "mimik": "skepsis",
+      "titel": "Nicht automatisch"
+     },
+     {
+      "text": "Du musst deiner Bank einen Freistellungsauftrag geben.",
+      "szene": "karte",
+      "zeilen": [
+       "Das brauchst du:",
+       "Freistellungsauftrag"
+      ],
+      "mimik": "froh"
+     }
+    ],
+    [
+     {
+      "text": "Was passiert ohne diesen Auftrag?",
+      "szene": "kauz",
+      "mimik": "skepsis",
+      "titel": "Und ohne Auftrag?"
+     }
+    ],
+    [
+     {
+      "text": "Von deinen 224 Euro",
+      "szene": "rechnung",
+      "posten": [
+       {
+        "text": "Zinsen",
+        "betrag": "+224 €",
+        "wert": 224
+       },
+       {
+        "text": "Steuer",
+        "betrag": "−59 €",
+        "wert": -59
+       },
+       {
+        "text": "Bleibt dir",
+        "betrag": "165 €",
+        "wert": 165,
+        "ergebnis": true
+       }
+      ],
+      "titel": "Ohne Freistellungsauftrag",
+      "fakt": [
+       "r1",
+       "r2"
+      ],
+      "bis": 1,
+      "mimik": "skepsis"
+     },
+     {
+      "text": "gehen dann rund 59 Euro Steuer ab.",
+      "szene": "rechnung",
+      "posten": [
+       {
+        "text": "Zinsen",
+        "betrag": "+224 €",
+        "wert": 224
+       },
+       {
+        "text": "Steuer",
+        "betrag": "−59 €",
+        "wert": -59
+       },
+       {
+        "text": "Bleibt dir",
+        "betrag": "165 €",
+        "wert": 165,
+        "ergebnis": true
+       }
+      ],
+      "titel": "Ohne Freistellungsauftrag",
+      "fakt": [
+       "r1",
+       "r2"
+      ],
+      "bis": 2,
+      "mimik": "sorge",
+      "weiter": true
+     },
+     {
+      "text": "Es bleiben 165 Euro.",
+      "szene": "rechnung",
+      "posten": [
+       {
+        "text": "Zinsen",
+        "betrag": "+224 €",
+        "wert": 224
+       },
+       {
+        "text": "Steuer",
+        "betrag": "−59 €",
+        "wert": -59
+       },
+       {
+        "text": "Bleibt dir",
+        "betrag": "165 €",
+        "wert": 165,
+        "ergebnis": true
+       }
+      ],
+      "titel": "Ohne Freistellungsauftrag",
+      "fakt": [
+       "r1",
+       "r2"
+      ],
+      "bis": 3,
+      "mimik": "sorge",
+      "weiter": true
+     }
+    ],
+    [
+     {
+      "text": "Zu viel gezahlte Steuer kannst du dir über die Steuererklärung zurückholen.",
+      "szene": "kauz",
+      "mimik": "froh",
+      "titel": "Zurückholen geht"
+     }
+    ],
+    [
+     {
+      "text": "Einfacher ist es, den Auftrag gleich zu stellen.",
+      "szene": "kauz",
+      "mimik": "froh",
+      "nah": true
+     }
+    ],
+    [
+     {
+      "text": "Und wie viel Geld brauchst du, bis die 1.000 Euro voll sind?",
+      "szene": "symbol",
+      "symbol": "geld",
+      "titel": "Wann ist die Grenze voll?",
+      "mimik": "froh",
+      "fakt": "pausch"
+     },
+     {
+      "text": "Beim Durchschnittszins sind es rund 44.600 Euro.",
+      "szene": "zahl",
+      "wert": "44.600 €",
+      "label": "Guthaben bei 2,24 % Zins",
+      "fakt": [
+       "r3"
+      ],
+      "ton": "neutral",
+      "mimik": "schock"
+     }
+    ],
+    [
+     {
+      "text": "Die meisten kleinen Sparguthaben bleiben also darunter.",
+      "szene": "kauz",
+      "mimik": "froh",
+      "titel": "Oft bleibt alles steuerfrei"
+     }
+    ]
+   ]
+  },
+  {
+   "titel": "Was die Preise fressen",
+   "saetze": [
+    [
+     {
+      "text": "Jetzt kommt der Teil, der auf keinem Kontoauszug steht.",
+      "szene": "symbol",
+      "symbol": "korb",
+      "titel": "Der stille Gegner",
+      "mimik": "sorge",
+      "ton": "schlecht"
+     }
+    ],
+    [
+     {
+      "text": "Im November lagen die Preise 2,6 Prozent höher als ein Jahr davor.",
+      "szene": "zahl",
+      "wert": "2,6 %",
+      "label": "Inflation im November",
+      "fakt": "inf",
+      "ton": "schlecht",
+      "mimik": "sorge",
+      "pfeil": "auf"
+     }
+    ],
+    [
+     {
+      "text": "Nehmen wir an, das geht ein Jahr so weiter.",
+      "szene": "kauz",
+      "mimik": "skepsis",
+      "titel": "Angenommen, es bleibt so"
+     }
+    ],
+    [
+     {
+      "text": "Was heute 10.000 Euro kostet,",
+      "szene": "symbol",
+      "symbol": "korb",
+      "titel": "Der gleiche Einkauf",
+      "mimik": "froh",
+      "fakt": "r4"
+     },
+     {
+      "text": "kostet dann 260 Euro mehr.",
+      "szene": "zahl",
+      "wert": "+260 €",
+      "label": "teurer nach einem Jahr",
+      "fakt": "r4",
+      "ton": "neutral",
+      "mimik": "schock"
+     }
+    ],
+    [
+     {
+      "text": "Du bekommst also 224 Euro Zinsen,",
+      "szene": "rechnung",
+      "posten": [
+       {
+        "text": "Zinsen",
+        "betrag": "+224 €",
+        "wert": 224
+       },
+       {
+        "text": "Höhere Preise",
+        "betrag": "−260 €",
+        "wert": -260
+       },
+       {
+        "text": "Unterm Strich",
+        "betrag": "−36 €",
+        "wert": -36,
+        "ergebnis": true
+       }
+      ],
+      "titel": "Zinsen gegen Preise",
+      "fakt": "r4",
+      "bis": 1,
+      "mimik": "froh"
+     },
+     {
+      "text": "aber die Preise nehmen dir 260 Euro.",
+      "szene": "rechnung",
+      "posten": [
+       {
+        "text": "Zinsen",
+        "betrag": "+224 €",
+        "wert": 224
+       },
+       {
+        "text": "Höhere Preise",
+        "betrag": "−260 €",
+        "wert": -260
+       },
+       {
+        "text": "Unterm Strich",
+        "betrag": "−36 €",
+        "wert": -36,
+        "ergebnis": true
+       }
+      ],
+      "titel": "Zinsen gegen Preise",
+      "fakt": "r4",
+      "bis": 2,
+      "mimik": "sorge",
+      "weiter": true
+     },
+     {
+      "text": "Unterm Strich fehlen dir 36 Euro.",
+      "szene": "rechnung",
+      "posten": [
+       {
+        "text": "Zinsen",
+        "betrag": "+224 €",
+        "wert": 224
+       },
+       {
+        "text": "Höhere Preise",
+        "betrag": "−260 €",
+        "wert": -260
+       },
+       {
+        "text": "Unterm Strich",
+        "betrag": "−36 €",
+        "wert": -36,
+        "ergebnis": true
+       }
+      ],
+      "titel": "Zinsen gegen Preise",
+      "fakt": "r4",
+      "bis": 3,
+      "mimik": "schock",
+      "weiter": true
+     }
+    ],
+    [
+     {
+      "text": "Und das ist noch der gute Fall.",
+      "szene": "kauz",
+      "mimik": "skepsis",
+      "nah": true
+     }
+    ],
+    [
+     {
+      "text": "Ohne Freistellungsauftrag",
+      "szene": "rechnung",
+      "posten": [
+       {
+        "text": "Zinsen",
+        "betrag": "+224 €",
+        "wert": 224
+       },
+       {
+        "text": "Steuer",
+        "betrag": "−59 €",
+        "wert": -59
+       },
+       {
+        "text": "Höhere Preise",
+        "betrag": "−260 €",
+        "wert": -260
+       },
+       {
+        "text": "Unterm Strich",
+        "betrag": "−95 €",
+        "wert": -95,
+        "ergebnis": true
+       }
+      ],
+      "titel": "Ohne Freistellungsauftrag",
+      "fakt": [
+       "r4",
+       "r2"
+      ],
+      "bis": 2,
+      "mimik": "sorge",
+      "weiter": false
+     },
+     {
+      "text": "sind es sogar 95 Euro Minus.",
+      "szene": "rechnung",
+      "posten": [
+       {
+        "text": "Zinsen",
+        "betrag": "+224 €",
+        "wert": 224
+       },
+       {
+        "text": "Steuer",
+        "betrag": "−59 €",
+        "wert": -59
+       },
+       {
+        "text": "Höhere Preise",
+        "betrag": "−260 €",
+        "wert": -260
+       },
+       {
+        "text": "Unterm Strich",
+        "betrag": "−95 €",
+        "wert": -95,
+        "ergebnis": true
+       }
+      ],
+      "titel": "Ohne Freistellungsauftrag",
+      "fakt": [
+       "r4",
+       "r2"
+      ],
+      "bis": 4,
+      "mimik": "schock",
+      "weiter": true
+     }
+    ],
+    [
+     {
+      "text": "Und mit einem besseren Zins?",
+      "szene": "kauz",
+      "mimik": "froh",
+      "titel": "Geht es auch besser?"
+     }
+    ],
+    [
+     {
+      "text": "Bei 4,21 Prozent wären es 421 Euro Zinsen.",
+      "szene": "rechnung",
+      "posten": [
+       {
+        "text": "Zinsen",
+        "betrag": "+421 €",
+        "wert": 421
+       },
+       {
+        "text": "Höhere Preise",
+        "betrag": "−260 €",
+        "wert": -260
+       },
+       {
+        "text": "Unterm Strich",
+        "betrag": "+161 €",
+        "wert": 161,
+        "ergebnis": true
+       }
+      ],
+      "titel": "Mit besserem Zins",
+      "fakt": [
+       "r5",
+       "top"
+      ],
+      "bis": 1,
+      "mimik": "froh"
+     },
+     {
+      "text": "Dann bleibt nach den Preisen",
+      "szene": "rechnung",
+      "posten": [
+       {
+        "text": "Zinsen",
+        "betrag": "+421 €",
+        "wert": 421
+       },
+       {
+        "text": "Höhere Preise",
+        "betrag": "−260 €",
+        "wert": -260
+       },
+       {
+        "text": "Unterm Strich",
+        "betrag": "+161 €",
+        "wert": 161,
+        "ergebnis": true
+       }
+      ],
+      "titel": "Mit besserem Zins",
+      "fakt": [
+       "r5",
+       "top"
+      ],
+      "bis": 2,
+      "mimik": "froh",
+      "weiter": true
+     },
+     {
+      "text": "ein Plus von 161 Euro.",
+      "szene": "rechnung",
+      "posten": [
+       {
+        "text": "Zinsen",
+        "betrag": "+421 €",
+        "wert": 421
+       },
+       {
+        "text": "Höhere Preise",
+        "betrag": "−260 €",
+        "wert": -260
+       },
+       {
+        "text": "Unterm Strich",
+        "betrag": "+161 €",
+        "wert": 161,
+        "ergebnis": true
+       }
+      ],
+      "titel": "Mit besserem Zins",
+      "fakt": [
+       "r5",
+       "top"
+      ],
+      "bis": 3,
+      "mimik": "froh",
+      "weiter": true
+     }
+    ],
+    [
+     {
+      "text": "Vorausgesetzt, der Zins gilt das ganze Jahr.",
+      "szene": "kauz",
+      "mimik": "skepsis",
+      "titel": "Nur wenn der Zins hält"
+     }
+    ]
+   ]
+  },
+  {
+   "titel": "Ist dein Geld sicher?",
+   "saetze": [
+    [
+     {
+      "text": "Ein hoher Zins ist schön.",
+      "szene": "kauz",
+      "mimik": "froh",
+      "nah": true
+     },
+     {
+      "text": "Aber was ist, wenn die Bank pleitegeht?",
+      "szene": "kauz",
+      "mimik": "sorge",
+      "titel": "Und wenn die Bank pleitegeht?"
+     }
+    ],
+    [
+     {
+      "text": "Dafür gibt es die gesetzliche Einlagensicherung.",
+      "szene": "symbol",
+      "symbol": "bank",
+      "titel": "Einlagensicherung",
+      "mimik": "froh"
+     },
+     {
+      "text": "Sie schützt bis zu 100.000 Euro.",
+      "szene": "zahl",
+      "wert": "100.000 €",
+      "label": "pro Kunde und Bank",
+      "fakt": "sich",
+      "ton": "gut",
+      "mimik": "froh"
+     }
+    ],
+    [
+     {
+      "text": "Wichtig ist: pro Kunde und Bank, nicht pro Konto.",
+      "szene": "kauz",
+      "mimik": "skepsis",
+      "titel": "Pro Kunde und Bank"
+     }
+    ],
+    [
+     {
+      "text": "Zwei Konten bei derselben Bank zählen also zusammen.",
+      "szene": "liste",
+      "titel": "So wird gezählt",
+      "punkte": [
+       "Zwei Konten, eine Bank: ein Schutz",
+       "Zwei Banken: zweimal Schutz"
+      ],
+      "bis": 1,
+      "mimik": "skepsis"
+     },
+     {
+      "text": "Bei zwei verschiedenen Banken gilt der Schutz zweimal.",
+      "szene": "liste",
+      "titel": "So wird gezählt",
+      "punkte": [
+       "Zwei Konten, eine Bank: ein Schutz",
+       "Zwei Banken: zweimal Schutz"
+      ],
+      "bis": 2,
+      "weiter": true,
+      "mimik": "froh"
+     }
+    ],
+    [
+     {
+      "text": "Auch andere Länder der Europäischen Union schützen Guthaben nach diesen Regeln.",
+      "szene": "symbol",
+      "symbol": "welt",
+      "titel": "Gilt in der ganzen EU",
+      "mimik": "froh"
+     }
+    ]
+   ]
+  },
+  {
+   "titel": "Was heißt das für dein Geld?",
+   "saetze": [
+    [
+     {
+      "text": "Und was heißt das für dein Geld?",
+      "szene": "kauz",
+      "mimik": "froh",
+      "geste": "brille",
+      "titel": "Was heißt das für dein Geld?"
+     }
+    ],
+    [
+     {
+      "text": "Drei Handgriffe, und du weißt Bescheid.",
+      "szene": "kauz",
+      "mimik": "froh",
+      "nah": true
+     }
+    ],
+    [
+     {
+      "text": "Erstens: Schau nach, welchen Zins deine Bank dir heute zahlt.",
+      "szene": "liste",
+      "titel": "Drei Handgriffe",
+      "punkte": [
+       "Zins nachsehen: Was zahlt deine Bank heute?",
+       "Freistellungsauftrag prüfen, bei jeder Bank",
+       "Sicherungsgrenze im Blick behalten"
+      ],
+      "bis": 1,
+      "haken": true,
+      "mimik": "froh"
+     }
+    ],
+    [
+     {
+      "text": "Zweitens: Prüfe, ob dein Freistellungsauftrag noch passt.",
+      "szene": "liste",
+      "titel": "Drei Handgriffe",
+      "punkte": [
+       "Zins nachsehen: Was zahlt deine Bank heute?",
+       "Freistellungsauftrag prüfen, bei jeder Bank",
+       "Sicherungsgrenze im Blick behalten"
+      ],
+      "bis": 2,
+      "haken": true,
+      "mimik": "froh",
+      "weiter": true
+     }
+    ],
+    [
+     {
+      "text": "Du darfst ihn auf mehrere Banken verteilen.",
+      "szene": "kauz",
+      "mimik": "froh",
+      "titel": "Aufteilen ist erlaubt"
+     },
+     {
+      "text": "Zusammen aber höchstens 1.000 Euro pro Person.",
+      "szene": "karte",
+      "zeilen": [
+       "Alle Banken zusammen:",
+       "höchstens 1.000 €"
+      ],
+      "fakt": "pausch",
+      "mimik": "skepsis"
+     }
+    ],
+    [
+     {
+      "text": "Drittens: Behalte die Sicherungsgrenze im Blick.",
+      "szene": "liste",
+      "titel": "Drei Handgriffe",
+      "punkte": [
+       "Zins nachsehen: Was zahlt deine Bank heute?",
+       "Freistellungsauftrag prüfen, bei jeder Bank",
+       "Sicherungsgrenze im Blick behalten"
+      ],
+      "bis": 3,
+      "haken": true,
+      "mimik": "froh",
+      "weiter": false
+     }
+    ],
+    [
+     {
+      "text": "Unsere Einschätzung:",
+      "szene": "kauz",
+      "mimik": "skepsis",
+      "titel": "Unsere Einschätzung"
+     },
+     {
+      "text": "Tagesgeld ist für viele vor allem ein Notgroschen, kein Weg zum Reichwerden.",
+      "szene": "kauz",
+      "mimik": "froh",
+      "titel": "Notgroschen, kein Goldesel"
+     }
+    ],
+    [
+     {
+      "text": "Wer die Zinsen kennt, die Steuer und die Preise,",
+      "szene": "kauz",
+      "mimik": "froh"
+     },
+     {
+      "text": "kann in Ruhe selbst entscheiden.",
+      "szene": "kauz",
+      "mimik": "froh",
+      "nah": true
+     }
+    ],
+    [
+     {
+      "text": "Welchen Zins zahlt dir deine Bank gerade?",
+      "szene": "frage",
+      "zeilen": [
+       "Meine Bank zahlt",
+       "? %"
+      ],
+      "mimik": "froh"
+     }
+    ],
+    [
+     {
+      "text": "Schreib es in die Kommentare.",
+      "szene": "kauz",
+      "mimik": "froh",
+      "titel": "Ab in die Kommentare"
+     }
+    ],
+    [
+     {
+      "text": "Danke fürs Zuschauen, und bleib hellwach!",
+      "szene": "abspann"
+     }
+    ]
+   ]
+  }
+ ]
+}

@@ -60,4 +60,4 @@ function flaeche(w,h){const v=document.getElementById('v');v.setAttribute('width
 function profil(){NOW=1;flaeche(1024,1024).innerHTML=rc(0,0,1024,1024,NB)+mond(868,150,92)+g(500,600,1.66,kauz({mimik:'froh',lx:.2,ly:-.1}))}
 function banner(){NOW=1;const X=2560,Y=1440;let h=rc(0,0,X,Y,NB)+mond(2150,330,120)+[.3,.42,.36,.52,.47,.62,.56,.74].map((q,i)=>rc(1560+i*125,Y-Y*q*.72,84,Y*q*.72,i%2?'#38507A':'#334A72')).join('');
  h+=g(1810,715,.66,kauz({mimik:'froh',lx:-.7}))+rc(0,1000,X,440,N)+rc(0,1000,X,14,O)+T(540,735,170,'Kauz & Kurse',C)+T(546,820,58,'Welt und Börse. Klar für dein Geld.',O,'start',600);flaeche(X,Y).innerHTML=h}
-</script>
+</script><script src="quer.js"></script>
