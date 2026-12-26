@@ -1,0 +1,457 @@
+{
+ "datum": "2026-12-26",
+ "titel": "Macht dich dein Tagesgeld gerade ärmer?",
+ "beschreibung": "Tagesgeld bringt im Schnitt 2,24 %, die Preise steigen um 2,6 %. Was der neue EZB-Zins, der Ölpreis und der DAX für dein Geld bedeuten.\n\nQuellen: Tagesgeldvergleich.net (1.12.2026), Destatis (November 2026), EZB (17.12.2026), Cash-Online (17.12.2026), Xetra-Schluss 23.12.2026, Brent-Schluss 24.12.2026, NPR (24.12.2026).\n\nMit KI erstellt, Stimme synthetisch. Allgemeine Information, keine Anlageberatung.",
+ "tags": [
+  "Tagesgeld",
+  "Zinsen",
+  "EZB",
+  "Inflation",
+  "DAX",
+  "Börse einfach erklärt"
+ ],
+ "fakten": [
+  {
+   "id": "tg",
+   "aussage": "Durchschnitt Tagesgeld 2,24 %, gerundet 2,2",
+   "kernzahl": true,
+   "stand": "2026-12-01",
+   "quelle": "Tagesgeldvergleich.net",
+   "url": "https://www.tagesgeldvergleich.net/statistiken/zinsentwicklung-tagesgeld-monatsvergleich.html",
+   "zweitquelle": "https://www.netz-trends.de/tagesgeld-zinsen-hoch-dezember-2026/"
+  },
+  {
+   "id": "inf",
+   "aussage": "Inflation Deutschland November 2,6 %, Oktober 2,8 %",
+   "kernzahl": true,
+   "amtlich": true,
+   "stand": "2026-12-10",
+   "quelle": "Destatis",
+   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html"
+  },
+  {
+   "id": "kk",
+   "aussage": "10.000 € bei 2,24 % Zins und 2,6 % Inflation: 10.000*1,0224/1,026 = rund 35 € weniger Kaufkraft",
+   "stand": "2026-12-26",
+   "quelle": "Eigene Rechnung vor Steuern",
+   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html"
+  },
+  {
+   "id": "ezb",
+   "aussage": "Einlagenzins 2,75 % ab 23. Dezember 2026",
+   "kernzahl": true,
+   "amtlich": true,
+   "stand": "2026-12-17",
+   "quelle": "EZB",
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+  },
+  {
+   "id": "oel",
+   "aussage": "Brent-Schluss 90,80 $, rund 91 Dollar, bei 1,0695 $ je Euro rund 85 €",
+   "kernzahl": true,
+   "stand": "2026-12-24",
+   "quelle": "Brent-Schluss 24.12.",
+   "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/",
+   "zweitquelle": "https://www.finanzen.at/rohstoffe/historisch/oelpreis"
+  },
+  {
+   "id": "dax",
+   "aussage": "DAX 26.305,62 am 23.12., Jahresschluss 2025 24.490,41, Plus 7 %",
+   "kernzahl": true,
+   "stand": "2026-12-23",
+   "quelle": "Xetra-Schluss 23.12.",
+   "url": "https://www.ariva.de/news/aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-in-12250775",
+   "zweitquelle": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-am-mittwoch-1-41-prozent-hoeher-vor-heiligabend/70697773"
+  },
+  {
+   "id": "usc",
+   "aussage": "Handelspause USA und China bis 10. Juli 2027",
+   "stand": "2026-12-24",
+   "quelle": "NPR, 24.12.",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+  },
+  {
+   "id": "top",
+   "aussage": "Top 5 Tagesgeld im Schnitt 4,21 %, rund 4",
+   "kernzahl": true,
+   "stand": "2026-12-01",
+   "quelle": "Tagesgeldvergleich.net",
+   "url": "https://www.tagesgeldvergleich.net/statistiken/zinsentwicklung-tagesgeld-monatsvergleich.html",
+   "zweitquelle": "https://www.netz-trends.de/tagesgeld-zinsen-hoch-dezember-2026/"
+  },
+  {
+   "id": "diff",
+   "aussage": "10.000 € zu 4,21 % statt 2,24 %: 421 € minus 224 € = 197 €, also fast 200 € im Jahr",
+   "stand": "2026-12-26",
+   "quelle": "Eigene Rechnung vor Steuern",
+   "url": "https://www.tagesgeldvergleich.net/statistiken/zinsentwicklung-tagesgeld-monatsvergleich.html"
+  },
+  {
+   "id": "dritte",
+   "aussage": "Dritte Zinserhöhung der EZB in diesem Jahr",
+   "stand": "2026-12-17",
+   "quelle": "EZB, Cash-Online",
+   "url": "https://www.cash-online.de/a/ezb-erhoeht-leitzins-zum-dritten-mal-einlagenzins-steigt-auf-275-prozent-733832/"
+  }
+ ],
+ "saetze": [
+  [
+   {
+    "text": "Macht dich dein Tagesgeld",
+    "szene": "kauz",
+    "mimik": "schock",
+    "titel": "Wirst du gerade ärmer?"
+   },
+   {
+    "text": "gerade ärmer?",
+    "szene": "kauz",
+    "mimik": "schock",
+    "nah": true,
+    "ton": "schlecht"
+   }
+  ],
+  [
+   {
+    "text": "Im Schnitt gibt es",
+    "szene": "symbol",
+    "symbol": "muenze",
+    "titel": "Tagesgeld"
+   },
+   {
+    "text": "nur rund 2,2 Prozent Zinsen.",
+    "szene": "zahl",
+    "wert": "2,24 %",
+    "label": "Tagesgeld im Schnitt",
+    "ton": "gut",
+    "mimik": "froh",
+    "fakt": "tg"
+   }
+  ],
+  [
+   {
+    "text": "Die Preise steigen aber",
+    "szene": "symbol",
+    "symbol": "korb",
+    "titel": "Preise",
+    "ton": "schlecht"
+   },
+   {
+    "text": "um 2,6 Prozent.",
+    "szene": "zahl",
+    "wert": "2,6 %",
+    "label": "Inflation im November",
+    "ton": "schlecht",
+    "mimik": "sorge",
+    "fakt": "inf"
+   }
+  ],
+  [
+   {
+    "text": "Im Oktober waren es sogar 2,8 Prozent.",
+    "szene": "balken",
+    "werte": [
+     {
+      "label": "Oktober",
+      "wert": 2.8,
+      "text": "2,8 %",
+      "ton": "schlecht"
+     },
+     {
+      "label": "November",
+      "wert": 2.6,
+      "text": "2,6 %",
+      "ton": "schlecht"
+     }
+    ],
+    "fakt": "inf"
+   }
+  ],
+  [
+   {
+    "text": "Bei 10.000 Euro fehlen dir",
+    "szene": "symbol",
+    "symbol": "geld",
+    "titel": "10.000 €",
+    "fakt": "kk"
+   },
+   {
+    "text": "nach einem Jahr rund 35 Euro Kaufkraft.",
+    "szene": "zahl",
+    "wert": "−35 €",
+    "label": "Kaufkraft in einem Jahr",
+    "ton": "schlecht",
+    "mimik": "schock",
+    "fakt": "kk"
+   }
+  ],
+  [
+   {
+    "text": "Seit dem 23.|dreiundzwanzigsten Dezember gilt aber",
+    "szene": "kalender",
+    "tag": "23.",
+    "monat": "Dezember",
+    "fakt": "ezb"
+   },
+   {
+    "text": "ein neuer Zins.",
+    "szene": "kauz",
+    "mimik": "froh"
+   }
+  ],
+  [
+   {
+    "text": "Die Europäische Zentralbank zahlt Banken jetzt",
+    "szene": "symbol",
+    "symbol": "bank",
+    "titel": "EZB"
+   },
+   {
+    "text": "2,75 Prozent.",
+    "szene": "zahl",
+    "wert": "2,75 %",
+    "label": "Einlagenzins für Banken",
+    "ton": "neutral",
+    "mimik": "skepsis",
+    "fakt": "ezb"
+   }
+  ],
+  [
+   {
+    "text": "Schon die dritte Erhöhung",
+    "szene": "symbol",
+    "symbol": "bank",
+    "titel": "Dritte Erhöhung",
+    "pfeil": "auf",
+    "fakt": "dritte"
+   },
+   {
+    "text": "in diesem Jahr.",
+    "szene": "kauz",
+    "mimik": "schock"
+   }
+  ],
+  [
+   {
+    "text": "Ob deine Bank das weitergibt?",
+    "szene": "kauz",
+    "mimik": "skepsis",
+    "titel": "Und deine Bank?"
+   }
+  ],
+  [
+   {
+    "text": "Das entscheidet sie selbst.",
+    "szene": "kauz",
+    "mimik": "skepsis",
+    "nah": true
+   }
+  ],
+  [
+   {
+    "text": "Warum steigen die Zinsen?",
+    "szene": "kauz",
+    "mimik": "skepsis",
+    "titel": "Warum?"
+   }
+  ],
+  [
+   {
+    "text": "Auch weil Energie teuer ist.",
+    "szene": "symbol",
+    "symbol": "blitz",
+    "titel": "Energie",
+    "ton": "schlecht"
+   },
+   {
+    "text": "Ein Fass Öl kostet",
+    "szene": "symbol",
+    "symbol": "oel",
+    "titel": "Öl der Sorte Brent"
+   },
+   {
+    "text": "rund 91 Dollar.",
+    "szene": "zahl",
+    "wert": "91 $",
+    "label": "rund 85 € pro Fass",
+    "ton": "schlecht",
+    "mimik": "sorge",
+    "fakt": "oel"
+   }
+  ],
+  [
+   {
+    "text": "Und die Börse?",
+    "szene": "kauz",
+    "mimik": "froh",
+    "nah": true
+   }
+  ],
+  [
+   {
+    "text": "Die steigt trotzdem.",
+    "szene": "linie",
+    "titel": "Börse",
+    "werte": null,
+    "symbolisch": true,
+    "ton": "gut"
+   }
+  ],
+  [
+   {
+    "text": "Der DAX liegt seit Jahresbeginn",
+    "szene": "kauz",
+    "mimik": "froh",
+    "titel": "DAX",
+    "ton": "gut"
+   },
+   {
+    "text": "rund 7 Prozent im Plus.",
+    "szene": "zahl",
+    "wert": "+7 %",
+    "label": "DAX seit Jahresbeginn",
+    "ton": "gut",
+    "mimik": "froh",
+    "fakt": "dax"
+   }
+  ],
+  [
+   {
+    "text": "Und die USA und China verlängern",
+    "szene": "symbol",
+    "symbol": "schiff",
+    "titel": "USA und China"
+   },
+   {
+    "text": "ihre Handelspause bis Juli.",
+    "szene": "karte",
+    "zeilen": [
+     "Handelspause",
+     "bis 10. Juli 2027"
+    ],
+    "fakt": "usc"
+   }
+  ],
+  [
+   {
+    "text": "Und was heißt das für dein Geld?",
+    "szene": "kauz",
+    "mimik": "froh",
+    "geste": "brille",
+    "titel": "Was heißt das für dein Geld?"
+   }
+  ],
+  [
+   {
+    "text": "Liegt dein Zins unter 2,6 Prozent,",
+    "szene": "balken",
+    "werte": [
+     {
+      "label": "Tagesgeld",
+      "wert": 2.24,
+      "text": "2,24 %",
+      "ton": "gut"
+     },
+     {
+      "label": "Preise",
+      "wert": 2.6,
+      "text": "2,6 %",
+      "ton": "schlecht"
+     }
+    ],
+    "fakt": [
+     "tg",
+     "inf"
+    ]
+   },
+   {
+    "text": "verlierst du Kaufkraft.",
+    "szene": "kauz",
+    "mimik": "sorge",
+    "ton": "schlecht",
+    "titel": "Geld verliert an Wert"
+   }
+  ],
+  [
+   {
+    "text": "Die besten Angebote zahlen rund 4 Prozent,",
+    "szene": "zahl",
+    "wert": "≈ 4 %",
+    "label": "beste fünf Angebote",
+    "ton": "gut",
+    "mimik": "froh",
+    "fakt": "top"
+   },
+   {
+    "text": "oft nur für Neukunden.",
+    "szene": "karte",
+    "zeilen": [
+     "Achtung:",
+     "oft nur Neukunden"
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Bei 10.000 Euro macht das",
+    "szene": "symbol",
+    "symbol": "muenze",
+    "titel": "Der Unterschied",
+    "fakt": "diff"
+   },
+   {
+    "text": "fast 200 Euro im Jahr aus.",
+    "szene": "zahl",
+    "wert": "≈ 200 €",
+    "label": "mehr Zinsen im Jahr",
+    "ton": "gut",
+    "mimik": "froh",
+    "fakt": "diff"
+   }
+  ],
+  [
+   {
+    "text": "Unsere Einschätzung:",
+    "szene": "kauz",
+    "mimik": "skepsis",
+    "titel": "Einschätzung"
+   },
+   {
+    "text": "Neue Kredite könnten teurer werden.",
+    "szene": "symbol",
+    "symbol": "haus",
+    "titel": "Kredite: teurer?",
+    "pfeil": "auf",
+    "ton": "schlecht"
+   }
+  ],
+  [
+   {
+    "text": "Wie viel Zinsen zahlt dir deine Bank?",
+    "szene": "frage",
+    "zeilen": [
+     "Meine Bank zahlt",
+     "? %"
+    ],
+    "mimik": "froh"
+   }
+  ],
+  [
+   {
+    "text": "Schreib es in die Kommentare.",
+    "szene": "kauz",
+    "mimik": "froh",
+    "nah": true
+   }
+  ],
+  [
+   {
+    "text": "Und bleib hellwach!",
+    "szene": "kauz",
+    "mimik": "froh",
+    "geste": "brille",
+    "titel": "Kauz & Kurse",
+    "nacht": true
+   }
+  ]
+ ]
+}
