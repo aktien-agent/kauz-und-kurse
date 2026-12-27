@@ -14,6 +14,12 @@ Aus einem Skript (JSON) wird eine fertige, geprüfte Folge im Hochformat.
 3. Skript schreiben, `folge.py` ausführen, Standbilder mit `node bild.js bau/NAME --vorschau` ansehen.
 4. Veröffentlichen nur nach den Regeln, die der Kanalbetreiber festgelegt hat (anfangs: einzeln freigeben).
 
+## Hochladen
+1. `video.mp4` (und bei langen Videos `titelbild.jpg`) in den Zweig `medien` legen, Ordner wie der Folgenname.
+2. Metricool holt die Datei über `https://raw.githubusercontent.com/aktien-agent/kauz-und-kurse/medien/ORDNER/video.mp4`.
+3. Angaben aus beitrag.json übernehmen, zuerst immer `privacy: private`. Öffentlich erst nach Freigabe und nur mit Impressum im Kanal.
+4. Danach den Status in Metricool prüfen (`PUBLISHED`) und in FREIGABEN.md eintragen.
+
 ## Aufbau (40 bis 95 Sekunden, so lang wie der Inhalt trägt)
 1. Frage, die den Zuschauer selbst betrifft. Kein Gruß, kein Logo-Vorspann.
 2. Die überraschende Zahl, dann ihr Gegenstück.
