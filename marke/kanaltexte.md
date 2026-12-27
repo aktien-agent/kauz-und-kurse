@@ -1,7 +1,7 @@
 # Kanaltexte Kauz & Kurse
 
 **Name:** Kauz & Kurse
-**Handle, erste Wahl:** @kauzundkurse (Ausweich: @kauz-und-kurse, @kauzkurse)
+**Alias:** @Kauz-und-Kurse (Kanal angelegt am 27.12.2026), https://www.youtube.com/@Kauz-und-Kurse
 
 ## YouTube-Kanalinfo
 Was bedeuten Zinsen, Börse und Weltgeschehen für dein Geld? Der Kauz schaut genau hin und erklärt es in gut einer Minute: klar, mit Quellen und ohne Fachsprache.
