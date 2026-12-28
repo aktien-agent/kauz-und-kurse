@@ -15,10 +15,10 @@ Aus einem Skript (JSON) wird eine fertige, geprüfte Folge im Hochformat.
 4. Veröffentlichen nur nach den Regeln, die der Kanalbetreiber festgelegt hat (anfangs: einzeln freigeben).
 
 ## Automatischer Lauf
-Rhythmus seit 27.12.2026: Shorts dienstags und donnerstags um 17:00 Uhr, langes Video sonntags um 11:00 Uhr (Produktion samstags). Zeiten in Europe/Berlin.
+Rhythmus seit 28.12.2026: Shorts montags, mittwochs und freitags um 17:00 Uhr, langes Video sonntags um 11:00 Uhr (Produktion samstags). Zeiten in Europe/Berlin.
 
 1. **Vorbereiten:** `git pull`. Fehlt der Ordner, Repository klonen und `./setup.sh` ausführen. FREIGABEN.md und die letzten fünf Skripte in `folgen/` lesen.
-2. **Thema:** eine aktuelle Frage, die das Geld normaler Leute betrifft, spürbar anders als die letzten fünf Folgen. Keine Pflicht zur Folge: Trägt kein Thema, lieber ausfallen lassen und das melden.
+2. **Thema:** Shorts beginnen mit einem frischen Nachrichten-Überblick (Welt, Wirtschaft und Notenbanken, Börse). Daraus die Nachricht nehmen, die den Geldbeutel normaler Leute am stärksten trifft. Lange Videos behandeln Fragen, nach denen Leute auch in Monaten noch suchen. Immer spürbar anders als die letzten fünf Folgen. Keine Pflicht zur Folge: Trägt kein Thema, lieber ausfallen lassen und das melden.
 3. **Recherche und Skript** nach den Regeln oben, Dateiname `JJJJ-MM-TT-thema` (lang: `JJJJ-MM-TT-lang-thema`).
 4. **Bauen:** `folge.py`. Bei STOPP das Skript korrigieren, nie die Prüfung. Danach Standbilder ansehen (Überlappungen, passende Bilder, Mimik, Rechtschreibung).
 5. **Bereitstellen:** Zeile in FREIGABEN.md mit „Freigabe offen“, committen, pushen, dann `./hochladen.sh NAME`. Das Skript gibt die Links aus.
@@ -47,7 +47,7 @@ Kurze Sätze, du-Ansprache, etwa alle zwei Sekunden eine neue Einstellung. Keine
 - **Eigener Mehrwert:** eine eigene Rechnung, ein Vergleich oder eine klare Einordnung. Nie nur Meldungen vorlesen.
 - **Spürbar anders als die letzten fünf Folgen:** anderes Thema, anderer Einstieg, andere Szenenfolge. Musik und Farbfolge wechseln automatisch. YouTube wertet gleichförmige KI-Serien als Spam.
 - KI-Kennzeichnung einschalten (steht in beitrag.json).
-- Klasse vor Masse: zwei Shorts und ein langes Video pro Woche. Shorts bringen neue Zuschauer, lange Videos die Wiedergabestunden.
+- Klasse vor Masse: drei Shorts und ein langes Video pro Woche. Shorts bringen neue Zuschauer, lange Videos die Wiedergabestunden.
 
 ## Szenen
 | szene | Felder |
