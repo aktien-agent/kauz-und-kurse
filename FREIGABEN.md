@@ -6,4 +6,4 @@ Nur freigegebene Folgen dürfen veröffentlicht werden. Ändern sich Zahlen oder
 |---|---|---|
 | 2026-12-26-lang-zinsen | lang | freigegeben am 26.12.2026, am 27.12.2026 vom Kanalbetreiber veröffentlicht (y5c7yW4eilw) |
 | 2026-12-26-tagesgeld | Short | freigegeben am 26.12.2026, am 27.12.2026 veröffentlicht (dnJgBSGbLFg) |
-| 2026-12-28-neujahr | Short | freigegeben am 28.12.2026, geplant 28.12.2026, 17:00 Uhr |
+| 2026-12-28-neujahr | Short | freigegeben und veröffentlicht am 28.12.2026 (uqnnxZmVobU) |
