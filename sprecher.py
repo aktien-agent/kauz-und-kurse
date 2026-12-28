@@ -4,7 +4,7 @@ from num2words import num2words
 W=pathlib.Path(__file__).parent; SR=44100; SID=5; TEMPO=1.07   # SID 5 = M1, "Stimme 2"
 def wort(tok):
     """'2,6' -> 'zwei Komma sechs'. Eigene Aussprache: 'DAX|Dax', Leerzeichen als _"""
-    if "|" in tok: a,b=tok.split("|"); return a,b.replace("_"," ")
+    if "|" in tok: a,b=tok.split("|"); return a.replace("_","\u00a0"),b.replace("_"," ")
     m=re.fullmatch(r"([−-]?)(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d+))?([.,?!:]?)",tok)
     if m and not(m[4]=="." and not m[3] and "." not in m[2] and len(m[2])<3):
         s=num2words(int(m[2].replace(".","")),lang="de")

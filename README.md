@@ -56,7 +56,7 @@ Kurze Sätze, du-Ansprache, etwa alle zwei Sekunden eine neue Einstellung. Keine
 | zahl | wert, label, mimik |
 | balken | werte: [{label, wert, text, ton}] |
 | linie | werte: [Zahlen] mit fakt, sonst symbolisch: true |
-| symbol | symbol (muenze, geld, bank, oel, blitz, korb, schiff, haus, fabrik, welt, chip, auto, gold), titel, pfeil (auf, ab) |
+| symbol | symbol (muenze, geld, bank, oel, blitz, korb, schiff, haus, fabrik, welt, chip, auto, gold, bahn, pille, brief), titel, pfeil (auf, ab) |
 | karte | zeilen |
 | kalender | tag, monat |
 | frage | zeilen: [Text, "? %"] |

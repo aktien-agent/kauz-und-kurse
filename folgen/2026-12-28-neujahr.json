@@ -1,0 +1,399 @@
+{
+ "datum": "2026-12-28",
+ "titel": "Mehr oder weniger Geld ab Januar 2027? Der Kauz rechnet nach",
+ "beschreibung": "Stromsteuer runter, Deutschlandticket, Medikamente und Porto rauf, dazu mehr Mindestlohn: Was ab 1. Januar 2027 bei dir ankommt.\n\nQuellen: Zoll und Bundesrat (18.12.2026), Verkehrsministerkonferenz (30.9.2026), Techniker Krankenkasse und AOK (Gesundheitsreform), Deutsche Post (Porto vorläufig genehmigt), Bundesregierung (Mindestlohn). Rechenbeispiele: eigene Rechnung. Strom bei 3.500 kWh inklusive Mehrwertsteuer und voller Weitergabe, nur die Steuer, andere Preisteile können sich ebenfalls ändern. Zuzahlung nie höher als der Preis des Mittels, Befreiung möglich.\n\nMit KI erstellt, Stimme synthetisch. Allgemeine Information, keine Anlageberatung.",
+ "tags": [
+  "Änderungen 2027",
+  "Stromsteuer",
+  "Deutschlandticket",
+  "Mindestlohn 2027",
+  "Zuzahlung",
+  "Porto",
+  "Geld einfach erklärt"
+ ],
+ "fakten": [
+  {
+   "id": "strom",
+   "aussage": "Stromsteuer 2027 befristet 0,1 Cent statt 2,05 Cent (gut 2 Cent) je kWh, vom 1. Januar bis 31. Dezember 2027, für alle Verbraucher",
+   "kernzahl": true,
+   "amtlich": true,
+   "stand": "2026-12-18",
+   "quelle": "Zoll",
+   "url": "https://www.zoll.de/SharedDocs/Fachmeldungen/Aktuelle-Einzelmeldungen/2026/steuern_stromsteuer_senkung_1.html",
+   "zweitquelle": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html"
+  },
+  {
+   "id": "stromr",
+   "aussage": "3.500 kWh * 1,95 Cent * 1,19 Mehrwertsteuer = 81,22 €, rund 81 € im Jahr, wenn der Versorger alles weitergibt",
+   "stand": "2026-12-28",
+   "quelle": "Zoll, eigene Rechnung",
+   "url": "https://www.zoll.de/SharedDocs/Fachmeldungen/Aktuelle-Einzelmeldungen/2026/steuern_stromsteuer_senkung_1.html"
+  },
+  {
+   "id": "ticket",
+   "aussage": "Deutschlandticket 66,80 € statt 63 € im Monat ab 1. Januar 2027",
+   "kernzahl": true,
+   "stand": "2026-09-30",
+   "quelle": "Verkehrsministerkonferenz",
+   "url": "https://www.lok-report.de/news/deutschland/verkehr/verkehrsministerkonferenz-preisanpassung-beim-deutschlandticket-ab-2027-auf-66-80-eur.html",
+   "zweitquelle": "https://www.vag.de/aktuelles/meldung/deutschlandticket-neuer-preis-ab-1-januar-2027"
+  },
+  {
+   "id": "ticketr",
+   "aussage": "12 * 3,80 € = 45,60 €, rund 46 € mehr im Jahr",
+   "stand": "2026-12-28",
+   "quelle": "VMK, eigene Rechnung",
+   "url": "https://www.vag.de/aktuelles/meldung/deutschlandticket-neuer-preis-ab-1-januar-2027"
+  },
+  {
+   "id": "rest",
+   "aussage": "81,22 € minus 45,60 € = 35,62 €, rund 36 €",
+   "stand": "2026-12-28",
+   "quelle": "Eigene Rechnung",
+   "url": "https://www.zoll.de/SharedDocs/Fachmeldungen/Aktuelle-Einzelmeldungen/2026/steuern_stromsteuer_senkung_1.html"
+  },
+  {
+   "id": "med",
+   "aussage": "Zuzahlung für Medikamente 10 Prozent des Preises, mindestens 7,50 € statt 5 €, höchstens 15 € statt 10 €, nie mehr als das Mittel kostet; gesetzlich Versicherte",
+   "kernzahl": true,
+   "stand": "2026-07-30",
+   "quelle": "Techniker Krankenkasse",
+   "url": "https://www.tk.de/techniker/versicherung/tk-leistungen/gesundheitsreform-2026-2027-zusammenfassung-2221204",
+   "zweitquelle": "https://www.aok.de/pk/news/gkv-aenderungen-fuer-versicherte-ab-2027/"
+  },
+  {
+   "id": "brief",
+   "aussage": "Standardbrief 1,15 € statt 95 Cent (0,95 €) ab 1. Januar 2027, vorläufig genehmigt am 18.12.2026",
+   "kernzahl": true,
+   "stand": "2026-12-18",
+   "quelle": "Deutsche Post",
+   "url": "https://group.dhl.com/de/presse/pressemitteilungen/2026/deutsche-post-ag-passt-briefporto-und-produkte-zum-ersten-januar-2027-an.html",
+   "zweitquelle": "https://www.teltarif.de/briefporto-portoerhoehung-deutsche-post-bundesnetzagentur-2027/news/106734.html"
+  },
+  {
+   "id": "lohn",
+   "aussage": "Mindestlohn 14,60 € statt 13,90 € brutto je Stunde ab 1. Januar 2027, plus 70 Cent",
+   "kernzahl": true,
+   "amtlich": true,
+   "stand": "2027-01-01",
+   "quelle": "Bundesregierung",
+   "url": "https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-faq-1688186"
+  },
+  {
+   "id": "lohnr",
+   "aussage": "0,70 € * 40 Stunden * 52 Wochen / 12 = 121,33 €, rund 121 € brutto mehr im Monat bei 40 Stunden pro Woche",
+   "stand": "2026-12-28",
+   "quelle": "Bundesregierung, eigene Rechnung",
+   "url": "https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-faq-1688186"
+  },
+  {
+   "id": "neu",
+   "aussage": "Änderungen ab 1. Januar 2027",
+   "stand": "2026-12-28",
+   "quelle": "Verbraucherzentrale NRW",
+   "url": "https://www.verbraucherzentrale.nrw/aenderungen2027"
+  }
+ ],
+ "saetze": [
+  [
+   {
+    "text": "Ab dem 1.|ersten Januar",
+    "szene": "kalender",
+    "tag": "1.",
+    "monat": "Januar",
+    "fakt": "neu"
+   },
+   {
+    "text": "ändert sich dein Geld.",
+    "szene": "kauz",
+    "mimik": "schock",
+    "titel": "Mehr oder weniger Geld?"
+   }
+  ],
+  [
+   {
+    "text": "Bleibt dir mehr oder weniger?",
+    "szene": "kauz",
+    "mimik": "skepsis",
+    "nah": true
+   }
+  ],
+  [
+   {
+    "text": "Zuerst die gute Nachricht:",
+    "szene": "symbol",
+    "symbol": "blitz",
+    "titel": "Strom",
+    "ton": "gut"
+   },
+   {
+    "text": "Die Stromsteuer fällt fast weg.",
+    "szene": "kauz",
+    "mimik": "froh",
+    "ton": "gut",
+    "titel": "Fast weg!"
+   }
+  ],
+  [
+   {
+    "text": "Von gut 2 Cent je Kilowattstunde auf 0,1 Cent.",
+    "szene": "balken",
+    "werte": [
+     {
+      "label": "2026",
+      "wert": 2.05,
+      "text": "2,05 Cent",
+      "ton": "schlecht"
+     },
+     {
+      "label": "2027",
+      "wert": 0.1,
+      "text": "0,1 Cent",
+      "ton": "gut"
+     }
+    ],
+    "fakt": [
+     "strom"
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Bei 3.500 Kilowattstunden im Jahr",
+    "szene": "symbol",
+    "symbol": "haus",
+    "titel": "3.500 kWh",
+    "fakt": "stromr"
+   },
+   {
+    "text": "spart das rund 81 Euro.",
+    "szene": "zahl",
+    "wert": "−81 €",
+    "label": "weniger Stromsteuer im Jahr",
+    "ton": "gut",
+    "mimik": "froh",
+    "fakt": "stromr"
+   }
+  ],
+  [
+   {
+    "text": "Aber nur, wenn dein Versorger alles weitergibt.",
+    "szene": "kauz",
+    "mimik": "skepsis",
+    "titel": "Wenn er es weitergibt"
+   }
+  ],
+  [
+   {
+    "text": "Fährst du mit dem Deutschlandticket?",
+    "szene": "symbol",
+    "symbol": "bahn",
+    "titel": "Deutschlandticket"
+   }
+  ],
+  [
+   {
+    "text": "Das kostet dann 66,80_€|sechsundsechzig_Euro_achtzig im Monat,",
+    "szene": "zahl",
+    "wert": "66,80 €",
+    "label": "statt 63 € im Monat",
+    "ton": "schlecht",
+    "mimik": "sorge",
+    "fakt": "ticket"
+   },
+   {
+    "text": "also rund 46 Euro mehr im Jahr.",
+    "szene": "zahl",
+    "wert": "+46 €",
+    "label": "im Jahr",
+    "ton": "schlecht",
+    "mimik": "schock",
+    "fakt": "ticketr"
+   }
+  ],
+  [
+   {
+    "text": "Vom Stromvorteil bleiben dir damit",
+    "szene": "kauz",
+    "mimik": "skepsis",
+    "titel": "Was bleibt?"
+   },
+   {
+    "text": "nur noch rund 36 Euro.",
+    "szene": "zahl",
+    "wert": "36 €",
+    "label": "Strom minus Ticket",
+    "ton": "neutral",
+    "mimik": "skepsis",
+    "fakt": "rest"
+   }
+  ],
+  [
+   {
+    "text": "Auch Medikamente auf Rezept",
+    "szene": "symbol",
+    "symbol": "pille",
+    "titel": "Medikamente",
+    "ton": "schlecht"
+   },
+   {
+    "text": "werden teurer.",
+    "szene": "kauz",
+    "mimik": "sorge",
+    "nah": true,
+    "ton": "schlecht"
+   }
+  ],
+  [
+   {
+    "text": "Gesetzlich Versicherte zahlen meist mindestens 7,50_€|sieben_Euro_fünfzig statt 5 Euro dazu.",
+    "szene": "balken",
+    "werte": [
+     {
+      "label": "bisher",
+      "wert": 5,
+      "text": "5 €",
+      "ton": "gut"
+     },
+     {
+      "label": "ab Januar",
+      "wert": 7.5,
+      "text": "7,50 €",
+      "ton": "schlecht"
+     }
+    ],
+    "fakt": "med"
+   }
+  ],
+  [
+   {
+    "text": "Und ein normaler Brief kostet",
+    "szene": "symbol",
+    "symbol": "brief",
+    "titel": "Standardbrief"
+   },
+   {
+    "text": "1,15_€|einen_Euro_fünfzehn statt 95 Cent.",
+    "szene": "zahl",
+    "wert": "1,15 €",
+    "label": "statt 0,95 €",
+    "ton": "schlecht",
+    "mimik": "schock",
+    "fakt": "brief"
+   }
+  ],
+  [
+   {
+    "text": "Mehr Geld gibt es beim Mindestlohn.",
+    "szene": "kauz",
+    "mimik": "froh",
+    "titel": "Mindestlohn",
+    "ton": "gut"
+   }
+  ],
+  [
+   {
+    "text": "Er steigt auf 14,60_€|vierzehn_Euro_sechzig pro Stunde.",
+    "szene": "zahl",
+    "wert": "14,60 €",
+    "label": "brutto, bisher 13,90 €",
+    "ton": "gut",
+    "mimik": "froh",
+    "fakt": "lohn"
+   }
+  ],
+  [
+   {
+    "text": "Bei 40 Stunden pro Woche sind das",
+    "szene": "symbol",
+    "symbol": "geld",
+    "titel": "40 Stunden pro Woche",
+    "fakt": "lohnr"
+   },
+   {
+    "text": "rund 121 Euro brutto mehr im Monat.",
+    "szene": "zahl",
+    "wert": "+121 €",
+    "label": "brutto im Monat",
+    "ton": "gut",
+    "mimik": "froh",
+    "fakt": "lohnr"
+   }
+  ],
+  [
+   {
+    "text": "Und was heißt das für dein Geld?",
+    "szene": "kauz",
+    "mimik": "froh",
+    "geste": "brille",
+    "titel": "Was heißt das für dein Geld?"
+   }
+  ],
+  [
+   {
+    "text": "Schau auf deine Stromrechnung:",
+    "szene": "symbol",
+    "symbol": "blitz",
+    "titel": "Stromrechnung prüfen"
+   },
+   {
+    "text": "Kommt die Senkung bei dir an?",
+    "szene": "karte",
+    "zeilen": [
+     "Neuer Abschlag?",
+     "Neuer Preis?"
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Unsere Einschätzung:",
+    "szene": "kauz",
+    "mimik": "skepsis",
+    "titel": "Einschätzung"
+   },
+   {
+    "text": "Wer pendelt und oft Rezepte einlöst,",
+    "szene": "kauz",
+    "mimik": "sorge",
+    "nah": true
+   },
+   {
+    "text": "könnte vom Stromvorteil wenig merken.",
+    "szene": "kauz",
+    "mimik": "sorge",
+    "titel": "Wenig übrig?"
+   }
+  ],
+  [
+   {
+    "text": "Bleibt dir im neuen Jahr mehr oder weniger?",
+    "szene": "frage",
+    "zeilen": [
+     "Mir bleibt 2027",
+     "mehr / weniger"
+    ],
+    "mimik": "froh",
+    "fakt": "neu"
+   }
+  ],
+  [
+   {
+    "text": "Schreib es in die Kommentare.",
+    "szene": "kauz",
+    "mimik": "froh",
+    "nah": true
+   }
+  ],
+  [
+   {
+    "text": "Und bleib hellwach!",
+    "szene": "kauz",
+    "mimik": "froh",
+    "geste": "brille",
+    "titel": "Kauz & Kurse",
+    "nacht": true
+   }
+  ]
+ ]
+}
