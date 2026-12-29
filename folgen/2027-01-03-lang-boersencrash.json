@@ -1,0 +1,1036 @@
+{
+ "format": "lang",
+ "datum": "2026-12-29",
+ "titel": "Börsencrash: Was passiert dann mit deinem Geld?",
+ "titelbild": {
+  "zeilen": [
+   "Börsencrash: Geld weg?",
+   "−50 %"
+  ],
+  "mimik": "schock",
+  "ton": "schlecht",
+  "fakt": "halb"
+ },
+ "beschreibung": "Dein Depot halbiert sich: Ist das Geld weg? Der Kauz erklärt, was bei einem Börsencrash mit Tagesgeld, Aktien und ETFs passiert, wie lange die Erholung früher gedauert hat und warum Panik oft teuer wird. Am Ende gibt es eine Checkliste.\n\n{KAPITEL}\n\nQuellen: DAX-Einbrüche nach aktiencheck.de, DAS INVESTMENT und fne.de (gerundet, Schlusskurse, DAX mit eingerechneten Dividenden), Rekord 2020: Berliner Zeitung, Japan: CNBC und NZ Herald (22.2.2024), Einlagensicherung: BaFin. Rechenbeispiele: eigene Rechnung, vereinfacht, ohne Steuern und Gebühren. Vergangene Entwicklungen sagen nichts Sicheres über die Zukunft.\n\nMit KI erstellt, Stimme synthetisch. Allgemeine Information, keine Anlageberatung.",
+ "tags": [
+  "Börsencrash",
+  "Aktien",
+  "ETF",
+  "DAX",
+  "Geldanlage",
+  "Notgroschen",
+  "Börse einfach erklärt",
+  "Geld einfach erklärt"
+ ],
+ "fakten": [
+  {
+   "id": "alle",
+   "aussage": "DAX bis zum alten Hoch: ab 2000 gut 7 Jahre, ab 2007 knapp 6 Jahre, ab 2020 rund 10 Monate",
+   "stand": "2026-12-28",
+   "quelle": "aktiencheck.de",
+   "url": "https://aktiencheck.de/artikel/dax-crash-archiv-einbrueche-seit-1988-dauer-erholung"
+  },
+  {
+   "id": "halb",
+   "aussage": "10.000 € minus 50 Prozent = 5.000 €, also −5.000 €. Von 5.000 € zurück auf 10.000 € braucht es plus 100 Prozent, Verdopplung",
+   "stand": "2026-12-29",
+   "quelle": "Eigene Rechnung",
+   "url": "https://aktiencheck.de/artikel/dax-crash-archiv-einbrueche-seit-1988-dauer-erholung"
+  },
+  {
+   "id": "zwanzig",
+   "aussage": "Nach minus 20 Prozent braucht es plus 25 Prozent (8.000 € * 1,25 = 10.000 €)",
+   "stand": "2026-12-29",
+   "quelle": "Eigene Rechnung",
+   "url": "https://aktiencheck.de/artikel/dax-crash-archiv-einbrueche-seit-1988-dauer-erholung"
+  },
+  {
+   "id": "d00",
+   "aussage": "DAX März 2000 bis März 2003: rund 73 Prozent Verlust (−73 %), altes Hoch nach gut 7 Jahren im Sommer 2007 wieder erreicht",
+   "kernzahl": true,
+   "stand": "2026-12-28",
+   "quelle": "aktiencheck.de, DAS INVESTMENT",
+   "url": "https://aktiencheck.de/artikel/dax-crash-archiv-einbrueche-seit-1988-dauer-erholung",
+   "zweitquelle": "https://www.dasinvestment.com/boersencrash-finanzkrise-historie/"
+  },
+  {
+   "id": "d07",
+   "aussage": "DAX Juli 2007 bis März 2009: rund 55 Prozent Verlust (−55 %), altes Hoch nach knapp 6 Jahren im Mai 2013 wieder erreicht",
+   "kernzahl": true,
+   "stand": "2026-12-28",
+   "quelle": "aktiencheck.de, fne.de",
+   "url": "https://aktiencheck.de/artikel/dax-crash-archiv-einbrueche-seit-1988-dauer-erholung",
+   "zweitquelle": "https://fne.de/boersencrash/"
+  },
+  {
+   "id": "d20",
+   "aussage": "DAX Februar bis März 2020: rund 39 Prozent Verlust (−39 %), neues Rekordhoch am 28. Dezember 2020 nach rund 10 Monaten",
+   "kernzahl": true,
+   "stand": "2026-12-28",
+   "quelle": "aktiencheck.de, Berliner Zeitung",
+   "url": "https://aktiencheck.de/artikel/dax-crash-archiv-einbrueche-seit-1988-dauer-erholung",
+   "zweitquelle": "https://www.berliner-zeitung.de/news/dax-steigt-auf-rekordhoch-li.128662"
+  },
+  {
+   "id": "jap",
+   "aussage": "Japans Nikkei übertraf sein Hoch vom Dezember 1989 erst am 22. Februar 2024, nach rund 34 Jahren",
+   "kernzahl": true,
+   "stand": "2024-02-22",
+   "quelle": "CNBC, NZ Herald",
+   "url": "https://www.cnbc.com/amp/2024/02/22/japans-nikkei-hits-all-time-high-on-reforms-robust-corporate-earnings.html",
+   "zweitquelle": "https://www.nzherald.co.nz/business/companies/banking-finance/japans-nikkei-eclipses-record-high-after-34-years/6VBT4VZSQVGAJN52VHPL6MHGGY/"
+  },
+  {
+   "id": "sich",
+   "aussage": "Gesetzliche Einlagensicherung 100.000 € pro Kunde und Bank",
+   "kernzahl": true,
+   "amtlich": true,
+   "stand": "2026-12-26",
+   "quelle": "BaFin",
+   "url": "https://www.bafin.de/DE/verbraucherinnen-verbraucher/themen-finanzprodukte/geldanlage/spareinlagen/tagesgeld/tagesgeld.html"
+  },
+  {
+   "id": "panik",
+   "aussage": "Beispiel: 10.000 € fallen auf 5.000 €. Ausstieg am Tief, Rückkehr nach 40 Prozent Anstieg (Markt bei 7.000 €). Bis zum alten Hoch steigt der Markt um Faktor 10/7: 5.000 € * 10/7 = 7.143 €, gerundet 7.100 €. Es fehlen 2.857 €, gerundet 2.900 €",
+   "stand": "2026-12-29",
+   "quelle": "Eigene Rechnung",
+   "url": "https://aktiencheck.de/artikel/dax-crash-archiv-einbrueche-seit-1988-dauer-erholung"
+  },
+  {
+   "id": "spar",
+   "aussage": "100 € bei 50 € je Anteil = 2 Anteile, bei 25 € je Anteil = 4 Anteile, doppelt so viele",
+   "stand": "2026-12-29",
+   "quelle": "Eigene Rechnung",
+   "url": "https://aktiencheck.de/artikel/dax-crash-archiv-einbrueche-seit-1988-dauer-erholung"
+  }
+ ],
+ "kapitel": [
+  {
+   "saetze": [
+    [
+     {
+      "text": "Stell dir vor, dein Depot fällt um die Hälfte.",
+      "szene": "zahl",
+      "wert": "−50 %",
+      "label": "in wenigen Monaten",
+      "fakt": "halb",
+      "ton": "schlecht",
+      "mimik": "schock",
+      "pfeil": "ab"
+     }
+    ],
+    [
+     {
+      "text": "Aus 10.000 Euro",
+      "szene": "rechnung",
+      "titel": "Ein Crash trifft dein Depot",
+      "posten": [
+       {
+        "text": "Vorher",
+        "betrag": "10.000 €",
+        "wert": 10000
+       },
+       {
+        "text": "Crash",
+        "betrag": "−5.000 €",
+        "wert": -5000
+       },
+       {
+        "text": "Im Depot",
+        "betrag": "5.000 €",
+        "wert": 5000,
+        "ergebnis": true
+       }
+      ],
+      "fakt": "halb",
+      "bis": 1,
+      "mimik": "froh",
+      "weiter": false
+     },
+     {
+      "text": "werden 5.000 Euro.",
+      "szene": "rechnung",
+      "titel": "Ein Crash trifft dein Depot",
+      "posten": [
+       {
+        "text": "Vorher",
+        "betrag": "10.000 €",
+        "wert": 10000
+       },
+       {
+        "text": "Crash",
+        "betrag": "−5.000 €",
+        "wert": -5000
+       },
+       {
+        "text": "Im Depot",
+        "betrag": "5.000 €",
+        "wert": 5000,
+        "ergebnis": true
+       }
+      ],
+      "fakt": "halb",
+      "bis": 3,
+      "mimik": "schock",
+      "weiter": true
+     }
+    ],
+    [
+     {
+      "text": "Ist das Geld jetzt weg?",
+      "szene": "kauz",
+      "mimik": "sorge",
+      "nah": true
+     }
+    ],
+    [
+     {
+      "text": "Und was machst du dann?",
+      "szene": "kauz",
+      "mimik": "skepsis",
+      "titel": "Was machst du dann?"
+     }
+    ],
+    [
+     {
+      "text": "Wir schauen uns das in Ruhe an,",
+      "szene": "kauz",
+      "mimik": "froh",
+      "titel": "Ganz in Ruhe"
+     },
+     {
+      "text": "mit echten Zahlen aus der Vergangenheit.",
+      "szene": "linie",
+      "titel": "Was früher geschah",
+      "werte": [
+       5,
+       8,
+       3,
+       4,
+       6,
+       5,
+       9
+      ],
+      "symbolisch": true,
+      "ton": "gut",
+      "mimik": "froh"
+     }
+    ],
+    [
+     {
+      "text": "Und am Ende bekommst du eine Checkliste für den Ernstfall.",
+      "szene": "kauz",
+      "mimik": "froh",
+      "geste": "brille",
+      "titel": "Deine Checkliste"
+     }
+    ]
+   ]
+  },
+  {
+   "titel": "Was ist ein Crash?",
+   "saetze": [
+    [
+     {
+      "text": "Eine Aktie ist ein kleiner Anteil an einer Firma.",
+      "szene": "symbol",
+      "symbol": "fabrik",
+      "titel": "Eine Aktie",
+      "mimik": "froh"
+     }
+    ],
+    [
+     {
+      "text": "Ihr Preis ändert sich ständig,",
+      "szene": "kauz",
+      "mimik": "froh",
+      "titel": "Der Preis schwankt"
+     },
+     {
+      "text": "je nachdem, was andere dafür zahlen wollen.",
+      "szene": "kauz",
+      "mimik": "skepsis",
+      "nah": true
+     }
+    ],
+    [
+     {
+      "text": "Bei einem Crash wollen plötzlich sehr viele gleichzeitig raus.",
+      "szene": "kauz",
+      "mimik": "schock",
+      "titel": "Alle wollen raus"
+     }
+    ],
+    [
+     {
+      "text": "Dann fallen die Preise schnell und stark.",
+      "szene": "linie",
+      "titel": "Kurse im Crash",
+      "werte": [
+       8,
+       8.4,
+       8,
+       5.5,
+       4.6,
+       3
+      ],
+      "symbolisch": true,
+      "ton": "schlecht",
+      "mimik": "schock"
+     }
+    ],
+    [
+     {
+      "text": "Eine feste Grenze, ab wann es Crash heißt, gibt es nicht.",
+      "szene": "kauz",
+      "mimik": "skepsis",
+      "titel": "Keine feste Grenze"
+     }
+    ],
+    [
+     {
+      "text": "Der Auslöser ist jedes Mal ein anderer:",
+      "szene": "kauz",
+      "mimik": "skepsis",
+      "titel": "Jedes Mal anders"
+     }
+    ],
+    [
+     {
+      "text": "Mal platzt eine Blase bei Internetfirmen,",
+      "szene": "symbol",
+      "symbol": "welt",
+      "titel": "Internetfirmen",
+      "mimik": "skepsis"
+     },
+     {
+      "text": "mal wanken die Banken,",
+      "szene": "symbol",
+      "symbol": "bank",
+      "titel": "Banken",
+      "mimik": "sorge"
+     },
+     {
+      "text": "mal legt eine Pandemie alles lahm.",
+      "szene": "karte",
+      "zeilen": [
+       "Mal ist es",
+       "eine Pandemie"
+      ],
+      "mimik": "sorge"
+     }
+    ]
+   ]
+  },
+  {
+   "titel": "Was passiert mit deinem Geld?",
+   "saetze": [
+    [
+     {
+      "text": "Das hängt davon ab, wo es liegt.",
+      "szene": "kauz",
+      "mimik": "skepsis",
+      "titel": "Wo liegt dein Geld?"
+     }
+    ],
+    [
+     {
+      "text": "Auf dem Tagesgeldkonto ändert ein Börsencrash deinen Betrag nicht.",
+      "szene": "liste",
+      "titel": "Drei Orte für dein Geld",
+      "punkte": [
+       "Tagesgeld: Betrag bleibt gleich",
+       "Aktie: kann wertlos werden",
+       "ETF: fällt mit, aber breit verteilt"
+      ],
+      "bis": 1,
+      "mimik": "froh",
+      "weiter": false,
+      "haken": false
+     }
+    ],
+    [
+     {
+      "text": "Dort schützt dich die Einlagensicherung bis 100.000 Euro.",
+      "szene": "zahl",
+      "wert": "100.000 €",
+      "label": "pro Kunde und Bank",
+      "fakt": "sich",
+      "ton": "gut",
+      "mimik": "froh"
+     }
+    ],
+    [
+     {
+      "text": "Bei einer einzelnen Aktie ist das Risiko am größten.",
+      "szene": "liste",
+      "titel": "Drei Orte für dein Geld",
+      "punkte": [
+       "Tagesgeld: Betrag bleibt gleich",
+       "Aktie: kann wertlos werden",
+       "ETF: fällt mit, aber breit verteilt"
+      ],
+      "bis": 2,
+      "mimik": "sorge",
+      "weiter": false,
+      "haken": false
+     },
+     {
+      "text": "Geht die Firma pleite, kann alles weg sein.",
+      "szene": "symbol",
+      "symbol": "fabrik",
+      "titel": "Alles weg?",
+      "mimik": "schock",
+      "ton": "schlecht"
+     }
+    ],
+    [
+     {
+      "text": "Ein ETF bündelt viele Aktien in einem Korb.",
+      "szene": "liste",
+      "titel": "Drei Orte für dein Geld",
+      "punkte": [
+       "Tagesgeld: Betrag bleibt gleich",
+       "Aktie: kann wertlos werden",
+       "ETF: fällt mit, aber breit verteilt"
+      ],
+      "bis": 3,
+      "mimik": "froh",
+      "weiter": false,
+      "haken": false
+     }
+    ],
+    [
+     {
+      "text": "Er fällt in einem Crash mit.",
+      "szene": "symbol",
+      "symbol": "korb",
+      "titel": "Der Korb fällt mit",
+      "mimik": "sorge",
+      "pfeil": "ab",
+      "ton": "schlecht"
+     },
+     {
+      "text": "Aber dass alle Firmen gleichzeitig pleitegehen, ist sehr unwahrscheinlich.",
+      "szene": "kauz",
+      "mimik": "froh",
+      "titel": "Breit verteilt"
+     }
+    ],
+    [
+     {
+      "text": "Und das Wichtigste:",
+      "szene": "kauz",
+      "mimik": "froh",
+      "nah": true
+     },
+     {
+      "text": "Fällt der Kurs, hast du immer noch gleich viele Anteile.",
+      "szene": "karte",
+      "zeilen": [
+       "Der Preis fällt.",
+       "Deine Anteile bleiben."
+      ],
+      "mimik": "froh"
+     }
+    ],
+    [
+     {
+      "text": "Der Verlust steht erst fest, wenn du verkaufst.",
+      "szene": "kauz",
+      "mimik": "skepsis",
+      "titel": "Erst beim Verkauf steht er fest"
+     }
+    ],
+    [
+     {
+      "text": "Er ist trotzdem echt, solange die Kurse unten sind.",
+      "szene": "kauz",
+      "mimik": "sorge",
+      "nah": true
+     }
+    ]
+   ]
+  },
+  {
+   "titel": "So lief es früher",
+   "saetze": [
+    [
+     {
+      "text": "Schauen wir auf den DAX, den bekanntesten deutschen Index.",
+      "szene": "kauz",
+      "mimik": "froh",
+      "titel": "Der DAX als Beispiel"
+     }
+    ],
+    [
+     {
+      "text": "Ab März 2000",
+      "szene": "kalender",
+      "tag": "2000",
+      "monat": "März",
+      "fakt": "d00",
+      "mimik": "skepsis"
+     },
+     {
+      "text": "verlor er rund 73 Prozent.",
+      "szene": "zahl",
+      "wert": "−73 %",
+      "label": "Internetblase, bis März 2003",
+      "fakt": "d00",
+      "ton": "schlecht",
+      "mimik": "schock",
+      "pfeil": "ab"
+     }
+    ],
+    [
+     {
+      "text": "Bis zum alten Hoch dauerte es gut 7 Jahre.",
+      "szene": "zahl",
+      "wert": "≈ 7 Jahre",
+      "label": "bis zum alten Hoch",
+      "fakt": "d00",
+      "ton": "neutral",
+      "mimik": "sorge"
+     }
+    ],
+    [
+     {
+      "text": "In der Finanzkrise ab 2007",
+      "szene": "symbol",
+      "symbol": "bank",
+      "titel": "Finanzkrise",
+      "mimik": "sorge",
+      "fakt": "d07"
+     },
+     {
+      "text": "waren es rund 55 Prozent.",
+      "szene": "zahl",
+      "wert": "−55 %",
+      "label": "Juli 2007 bis März 2009",
+      "fakt": "d07",
+      "ton": "schlecht",
+      "mimik": "schock",
+      "pfeil": "ab"
+     }
+    ],
+    [
+     {
+      "text": "Die Erholung dauerte knapp 6 Jahre.",
+      "szene": "zahl",
+      "wert": "≈ 6 Jahre",
+      "label": "bis zum alten Hoch",
+      "fakt": "d07",
+      "ton": "neutral",
+      "mimik": "sorge"
+     }
+    ],
+    [
+     {
+      "text": "Und in der Pandemie 2020",
+      "szene": "karte",
+      "zeilen": [
+       "Frühjahr 2020",
+       "Corona-Crash"
+      ],
+      "mimik": "sorge",
+      "fakt": "d20"
+     },
+     {
+      "text": "ging es um rund 39 Prozent nach unten.",
+      "szene": "zahl",
+      "wert": "−39 %",
+      "label": "Februar bis März 2020",
+      "fakt": "d20",
+      "ton": "schlecht",
+      "mimik": "schock",
+      "pfeil": "ab"
+     }
+    ],
+    [
+     {
+      "text": "Diesmal war das alte Hoch schon nach rund 10 Monaten zurück.",
+      "szene": "zahl",
+      "wert": "≈ 10 Monate",
+      "label": "bis zum alten Hoch",
+      "fakt": "d20",
+      "ton": "gut",
+      "mimik": "froh"
+     }
+    ],
+    [
+     {
+      "text": "Mal dauert es also Monate, mal viele Jahre.",
+      "szene": "tabelle",
+      "titel": "Zeit bis zum alten Hoch",
+      "zeilen": [
+       [
+        "Internetblase",
+        "ab 2000",
+        "≈ 7 Jahre"
+       ],
+       [
+        "Finanzkrise",
+        "ab 2007",
+        "≈ 6 Jahre"
+       ],
+       [
+        "Corona-Crash",
+        "ab 2020",
+        "≈ 10 Monate"
+       ]
+      ],
+      "fakt": "alle",
+      "mimik": "skepsis"
+     }
+    ],
+    [
+     {
+      "text": "Heißt das, es geht immer wieder hoch?",
+      "szene": "kauz",
+      "mimik": "skepsis",
+      "nah": true
+     },
+     {
+      "text": "Nein, sicher ist das nicht.",
+      "szene": "kauz",
+      "mimik": "sorge",
+      "titel": "Sicher ist das nicht"
+     }
+    ],
+    [
+     {
+      "text": "In Japan mussten Anleger nach 1989",
+      "szene": "symbol",
+      "symbol": "welt",
+      "titel": "Beispiel Japan",
+      "mimik": "sorge",
+      "fakt": "jap"
+     },
+     {
+      "text": "rund 34 Jahre auf ein neues Hoch warten.",
+      "szene": "zahl",
+      "wert": "34 Jahre",
+      "label": "bis zum neuen Rekord",
+      "fakt": "jap",
+      "ton": "schlecht",
+      "mimik": "schock"
+     }
+    ],
+    [
+     {
+      "text": "Deshalb ist es riskant, alles auf ein einziges Land zu setzen.",
+      "szene": "kauz",
+      "mimik": "skepsis",
+      "titel": "Nicht alles auf ein Land"
+     }
+    ]
+   ]
+  },
+  {
+   "titel": "Der teuerste Fehler",
+   "saetze": [
+    [
+     {
+      "text": "Jetzt wird es spannend.",
+      "szene": "kauz",
+      "mimik": "froh",
+      "nah": true
+     },
+     {
+      "text": "Nach minus 20 Prozent brauchst du plus 25 Prozent.",
+      "szene": "balken",
+      "titel": "Verlust und Aufholjagd",
+      "werte": [
+       {
+        "label": "Verlust",
+        "wert": 20,
+        "text": "20 %",
+        "ton": "schlecht"
+       },
+       {
+        "label": "Nötig",
+        "wert": 25,
+        "text": "25 %",
+        "ton": "gut"
+       }
+      ],
+      "fakt": "zwanzig",
+      "mimik": "skepsis"
+     }
+    ],
+    [
+     {
+      "text": "Nach minus 50 Prozent brauchst du sogar plus 100 Prozent.",
+      "szene": "balken",
+      "titel": "Verlust und Aufholjagd",
+      "werte": [
+       {
+        "label": "Verlust",
+        "wert": 50,
+        "text": "50 %",
+        "ton": "schlecht"
+       },
+       {
+        "label": "Nötig",
+        "wert": 100,
+        "text": "100 %",
+        "ton": "gut"
+       }
+      ],
+      "fakt": "halb",
+      "mimik": "schock"
+     }
+    ],
+    [
+     {
+      "text": "Denn aus der Hälfte muss wieder das Ganze werden.",
+      "szene": "kauz",
+      "mimik": "skepsis",
+      "titel": "Aus halb wird ganz"
+     }
+    ],
+    [
+     {
+      "text": "Und genau hier passiert oft der teuerste Fehler:",
+      "szene": "kauz",
+      "mimik": "sorge",
+      "titel": "Der teuerste Fehler"
+     },
+     {
+      "text": "Panik.",
+      "szene": "karte",
+      "zeilen": [
+       "Der teuerste Fehler:",
+       "Panik"
+      ],
+      "mimik": "schock"
+     }
+    ],
+    [
+     {
+      "text": "Ein Beispiel mit zwei Anlegern.",
+      "szene": "kauz",
+      "mimik": "froh",
+      "titel": "Zwei Anleger, ein Crash"
+     }
+    ],
+    [
+     {
+      "text": "Beide haben 10.000 Euro, und beide fallen auf 5.000 Euro.",
+      "szene": "symbol",
+      "symbol": "geld",
+      "titel": "Beide verlieren die Hälfte",
+      "mimik": "sorge",
+      "fakt": "halb"
+     }
+    ],
+    [
+     {
+      "text": "Der erste bleibt dabei.",
+      "szene": "kauz",
+      "mimik": "froh",
+      "titel": "Nummer eins wartet"
+     },
+     {
+      "text": "Der Markt erholt sich in unserem Beispiel ganz.",
+      "szene": "linie",
+      "titel": "Der Markt erholt sich",
+      "werte": [
+       8,
+       3,
+       3.6,
+       5,
+       6.4,
+       8
+      ],
+      "symbolisch": true,
+      "ton": "gut",
+      "mimik": "froh"
+     }
+    ],
+    [
+     {
+      "text": "Er hat wieder 10.000 Euro.",
+      "szene": "zahl",
+      "wert": "10.000 €",
+      "label": "wer dabeigeblieben ist",
+      "fakt": "halb",
+      "ton": "gut",
+      "mimik": "froh"
+     }
+    ],
+    [
+     {
+      "text": "Der zweite steigt am Tiefpunkt aus,",
+      "szene": "kauz",
+      "mimik": "sorge",
+      "titel": "Nummer zwei steigt aus"
+     },
+     {
+      "text": "und erst wieder ein, als die Kurse 40 Prozent höher stehen.",
+      "szene": "linie",
+      "titel": "Zu spät zurück",
+      "werte": [
+       8,
+       3,
+       3.6,
+       4.2
+      ],
+      "symbolisch": true,
+      "ton": "schlecht",
+      "mimik": "skepsis",
+      "fakt": "panik"
+     }
+    ],
+    [
+     {
+      "text": "Ist der Markt wieder oben, hat er nur rund 7.100 Euro.",
+      "szene": "zahl",
+      "wert": "≈ 7.100 €",
+      "label": "wer in Panik ausgestiegen ist",
+      "fakt": "panik",
+      "ton": "schlecht",
+      "mimik": "schock"
+     }
+    ],
+    [
+     {
+      "text": "Ihm fehlen rund 2.900 Euro.",
+      "szene": "balken",
+      "titel": "Gleicher Crash",
+      "werte": [
+       {
+        "label": "Geblieben",
+        "wert": 10000,
+        "text": "10.000 €",
+        "ton": "gut"
+       },
+       {
+        "label": "Ausgestiegen",
+        "wert": 7100,
+        "text": "7.100 €",
+        "ton": "schlecht"
+       }
+      ],
+      "fakt": [
+       "halb",
+       "panik"
+      ],
+      "mimik": "schock"
+     }
+    ],
+    [
+     {
+      "text": "Ob sich ein Markt erholt, weiß vorher aber niemand.",
+      "szene": "kauz",
+      "mimik": "skepsis",
+      "titel": "Vorher weiß es niemand"
+     }
+    ],
+    [
+     {
+      "text": "Das Schwierige ist also nicht der Ausstieg,",
+      "szene": "kauz",
+      "mimik": "skepsis"
+     },
+     {
+      "text": "sondern der richtige Moment für die Rückkehr.",
+      "szene": "kauz",
+      "mimik": "sorge",
+      "titel": "Wann wieder zurück?"
+     }
+    ]
+   ]
+  },
+  {
+   "titel": "Was heißt das für dein Geld?",
+   "saetze": [
+    [
+     {
+      "text": "Und was heißt das für dein Geld?",
+      "szene": "kauz",
+      "mimik": "froh",
+      "geste": "brille",
+      "titel": "Was heißt das für dein Geld?"
+     }
+    ],
+    [
+     {
+      "text": "Die beste Zeit für einen Plan ist, bevor es kracht.",
+      "szene": "kauz",
+      "mimik": "froh",
+      "titel": "Vorher planen"
+     }
+    ],
+    [
+     {
+      "text": "Erstens: Bewahre deinen Notgroschen getrennt auf.",
+      "szene": "liste",
+      "titel": "Checkliste",
+      "punkte": [
+       "Notgroschen getrennt halten",
+       "Nur Geld für viele Jahre",
+       "Auf viele Firmen verteilen",
+       "Plan vorher aufschreiben"
+      ],
+      "bis": 1,
+      "mimik": "froh",
+      "weiter": false,
+      "haken": true
+     }
+    ],
+    [
+     {
+      "text": "Dann musst du nicht verkaufen, wenn die Waschmaschine kaputtgeht.",
+      "szene": "kauz",
+      "mimik": "froh",
+      "titel": "Für die Waschmaschine"
+     }
+    ],
+    [
+     {
+      "text": "Zweitens: In Aktien gehört nur Geld, das du viele Jahre nicht brauchst.",
+      "szene": "liste",
+      "titel": "Checkliste",
+      "punkte": [
+       "Notgroschen getrennt halten",
+       "Nur Geld für viele Jahre",
+       "Auf viele Firmen verteilen",
+       "Plan vorher aufschreiben"
+      ],
+      "bis": 2,
+      "mimik": "froh",
+      "weiter": false,
+      "haken": true
+     }
+    ],
+    [
+     {
+      "text": "Drittens: Verteile es auf viele Firmen und Länder.",
+      "szene": "liste",
+      "titel": "Checkliste",
+      "punkte": [
+       "Notgroschen getrennt halten",
+       "Nur Geld für viele Jahre",
+       "Auf viele Firmen verteilen",
+       "Plan vorher aufschreiben"
+      ],
+      "bis": 3,
+      "mimik": "froh",
+      "weiter": false,
+      "haken": true
+     }
+    ],
+    [
+     {
+      "text": "Viertens: Schreib dir auf, was du im Crash tun willst.",
+      "szene": "liste",
+      "titel": "Checkliste",
+      "punkte": [
+       "Notgroschen getrennt halten",
+       "Nur Geld für viele Jahre",
+       "Auf viele Firmen verteilen",
+       "Plan vorher aufschreiben"
+      ],
+      "bis": 4,
+      "mimik": "froh",
+      "weiter": false,
+      "haken": true
+     }
+    ],
+    [
+     {
+      "text": "Und wenn du jeden Monat einen festen Betrag sparst?",
+      "szene": "kauz",
+      "mimik": "skepsis",
+      "titel": "Und mit Sparplan?"
+     }
+    ],
+    [
+     {
+      "text": "Bei halbem Preis bekommst du für 100 Euro doppelt so viele Anteile.",
+      "szene": "balken",
+      "titel": "Anteile für 100 €",
+      "werte": [
+       {
+        "label": "Preis 50 €",
+        "wert": 2,
+        "text": "2 Anteile",
+        "ton": "neutral"
+       },
+       {
+        "label": "Preis 25 €",
+        "wert": 4,
+        "text": "4 Anteile",
+        "ton": "gut"
+       }
+      ],
+      "fakt": "spar",
+      "mimik": "froh"
+     }
+    ],
+    [
+     {
+      "text": "Das hilft aber nur, wenn die Kurse später wieder steigen.",
+      "szene": "kauz",
+      "mimik": "skepsis",
+      "titel": "Nur wenn es wieder steigt"
+     }
+    ],
+    [
+     {
+      "text": "Unsere Einschätzung:",
+      "szene": "kauz",
+      "mimik": "skepsis",
+      "titel": "Unsere Einschätzung"
+     },
+     {
+      "text": "Der nächste Crash kommt wahrscheinlich, nur den Zeitpunkt kennt niemand.",
+      "szene": "kauz",
+      "mimik": "skepsis",
+      "titel": "Zeitpunkt unbekannt"
+     }
+    ],
+    [
+     {
+      "text": "Wer einen Plan hat,",
+      "szene": "kauz",
+      "mimik": "froh"
+     },
+     {
+      "text": "könnte dann ruhiger schlafen.",
+      "szene": "kauz",
+      "mimik": "froh",
+      "nah": true
+     }
+    ],
+    [
+     {
+      "text": "Was würdest du tun, wenn dein Depot sich halbiert?",
+      "szene": "frage",
+      "zeilen": [
+       "Im Crash würde ich",
+       "? ? ?"
+      ],
+      "mimik": "froh"
+     }
+    ],
+    [
+     {
+      "text": "Schreib es in die Kommentare.",
+      "szene": "kauz",
+      "mimik": "froh",
+      "titel": "Ab in die Kommentare"
+     }
+    ],
+    [
+     {
+      "text": "Danke fürs Zuschauen, und bleib hellwach!",
+      "szene": "abspann"
+     }
+    ]
+   ]
+  }
+ ]
+}

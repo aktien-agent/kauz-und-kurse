@@ -71,7 +71,9 @@ Gleicher Befehl, das Skript enthält `"format": "lang"`. Muster: `folgen/2026-12
 - **Länge:** 3 bis 15 Minuten, jedes Kapitel mindestens 10 Sekunden. So lang, wie der Inhalt trägt, nie strecken.
 - **Beschreibung:** `{KAPITEL}` wird durch die Zeitmarken ersetzt.
 - **Titelbild:** `titelbild: {zeilen: [Frage, große Zahl], mimik, ton, fakt}` ergibt titelbild.jpg mit 1280 x 720.
-- **Themen:** bevorzugt Fragen, nach denen Leute auch in Monaten noch suchen. Steuer- und Rechtsangaben nur mit amtlicher Quelle.
+- **Themen:** immer zeitlos, also Fragen, nach denen Leute auch in Jahren noch suchen. Keine Jahreszahl im Titel, keine Tageskurse, Beispielrechnungen („angenommen“) statt aktueller Zinssätze. Freibeträge und Steuersätze möglichst nur in die Beschreibung. Einmal im Jahr prüfen, ob noch alles stimmt.
+- **Themenliste (Wahl des Kanalbetreibers geht vor):** Börsencrash (3.1.2027), danach Zinseszins, Notgroschen, ETF, Gebühren, Schulden abbezahlen. Als Short außer der Reihe, höchstens zwei bis drei im Monat: Inflation, Dispo und Auszüge aus langen Videos.
+- Steuer- und Rechtsangaben nur mit amtlicher Quelle.
 - `pfeil` (auf, ab) nur setzen, wenn sich etwas wirklich bewegt. `ton` gibt nur die Farbe.
 - `mimik` in jeder Szene setzen, der Kauz ist immer im Bild.
 
