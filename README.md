@@ -53,7 +53,7 @@ Kurze Sätze, du-Ansprache, etwa alle zwei Sekunden eine neue Einstellung. Keine
 | szene | Felder |
 |---|---|
 | kauz | mimik (froh, schock, sorge, skepsis), titel, nah, geste, nacht |
-| zahl | wert, label, mimik |
+| zahl | wert, label, mimik, pfeil (auf, ab; sonst nach Vorzeichen) |
 | balken | werte: [{label, wert, text, ton}] |
 | linie | werte: [Zahlen] mit fakt, sonst symbolisch: true |
 | symbol | symbol (muenze, geld, bank, oel, blitz, korb, schiff, haus, fabrik, welt, chip, auto, gold, bahn, pille, brief), titel, pfeil (auf, ab) |

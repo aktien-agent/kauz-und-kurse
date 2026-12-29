@@ -1,0 +1,299 @@
+{
+ "datum": "2026-12-29",
+ "titel": "Minus 50 %, dann plus 50 %: Bist du wieder bei null?",
+ "beschreibung": "Ein Crash halbiert dein Depot, danach geht es 50 % hoch. Warum trotzdem 2.500 € fehlen und du plus 100 % brauchst.\n\nMehr dazu im langen Video „Börsencrash: Was passiert dann mit deinem Geld?“ auf diesem Kanal.\n\nQuellen: eigene Rechnung, ohne Steuern und Gebühren. DAX in der Finanzkrise nach aktiencheck.de und fne.de (gerundet). Vergangene Entwicklungen sagen nichts Sicheres über die Zukunft.\n\nMit KI erstellt, Stimme synthetisch. Allgemeine Information, keine Anlageberatung.",
+ "tags": [
+  "Börsencrash",
+  "Aktien",
+  "Prozentrechnung",
+  "DAX",
+  "ETF",
+  "Börse einfach erklärt",
+  "Geld einfach erklärt"
+ ],
+ "fakten": [
+  {
+   "id": "r",
+   "aussage": "10.000 € minus 50 Prozent (−50 %) = 5.000 €. Plus 50 Prozent (+50 %) davon sind 2.500 €, also 7.500 €. Es fehlen 2.500 €. Zurück auf 10.000 € braucht es plus 100 Prozent (+100 %)",
+   "stand": "2026-12-29",
+   "quelle": "Eigene Rechnung",
+   "url": "https://aktiencheck.de/artikel/dax-crash-archiv-einbrueche-seit-1988-dauer-erholung"
+  },
+  {
+   "id": "k",
+   "aussage": "minus 10 Prozent braucht rund plus 11 Prozent (9.000 € * 1,111), minus 20 Prozent braucht plus 25 Prozent (8.000 € * 1,25)",
+   "stand": "2026-12-29",
+   "quelle": "Eigene Rechnung",
+   "url": "https://aktiencheck.de/artikel/dax-crash-archiv-einbrueche-seit-1988-dauer-erholung"
+  },
+  {
+   "id": "d",
+   "aussage": "DAX in der Finanzkrise: rund 55 Prozent Verlust (−55 %), altes Hoch nach knapp 6 Jahren wieder erreicht (Juli 2007 bis Mai 2013)",
+   "kernzahl": true,
+   "stand": "2026-12-28",
+   "quelle": "aktiencheck.de, fne.de",
+   "url": "https://aktiencheck.de/artikel/dax-crash-archiv-einbrueche-seit-1988-dauer-erholung",
+   "zweitquelle": "https://fne.de/boersencrash/"
+  }
+ ],
+ "saetze": [
+  [
+   {
+    "fakt": "r",
+    "text": "Die Börse halbiert sich.",
+    "szene": "linie",
+    "titel": "Erst runter",
+    "werte": [
+     8,
+     7.6,
+     6,
+     4.5,
+     4
+    ],
+    "symbolisch": true,
+    "ton": "schlecht"
+   },
+   {
+    "fakt": "r",
+    "text": "Dann steigt sie um 50 Prozent.",
+    "szene": "linie",
+    "titel": "Dann rauf",
+    "werte": [
+     4,
+     4.4,
+     5,
+     5.4,
+     6
+    ],
+    "symbolisch": true,
+    "ton": "gut"
+   }
+  ],
+  [
+   {
+    "text": "Bist du wieder bei null?",
+    "szene": "kauz",
+    "mimik": "skepsis",
+    "titel": "Alles wieder gut?"
+   }
+  ],
+  [
+   {
+    "text": "Nein!",
+    "szene": "kauz",
+    "mimik": "schock",
+    "nah": true,
+    "ton": "schlecht"
+   }
+  ],
+  [
+   {
+    "text": "Rechnen wir nach.",
+    "szene": "kauz",
+    "mimik": "froh",
+    "titel": "Der Kauz rechnet nach"
+   }
+  ],
+  [
+   {
+    "text": "Du hast 10.000 Euro.",
+    "szene": "symbol",
+    "symbol": "geld",
+    "titel": "10.000 €",
+    "fakt": "r"
+   },
+   {
+    "text": "Minus 50 Prozent, bleiben 5.000.",
+    "szene": "zahl",
+    "wert": "5.000 €",
+    "label": "nach −50 %",
+    "fakt": "r",
+    "ton": "schlecht",
+    "mimik": "sorge",
+    "pfeil": "ab"
+   }
+  ],
+  [
+   {
+    "text": "Jetzt plus 50 Prozent.",
+    "szene": "kauz",
+    "mimik": "froh",
+    "titel": "Und jetzt rauf",
+    "fakt": "r"
+   },
+   {
+    "text": "Das sind aber nur 7.500 Euro.",
+    "szene": "zahl",
+    "wert": "7.500 €",
+    "label": "nach +50 %",
+    "fakt": "r",
+    "ton": "neutral",
+    "mimik": "schock"
+   }
+  ],
+  [
+   {
+    "text": "Denn die 50 Prozent rechnest du jetzt von der kleineren Summe.",
+    "szene": "kauz",
+    "mimik": "skepsis",
+    "titel": "Weniger Geld, weniger Plus",
+    "fakt": "r"
+   }
+  ],
+  [
+   {
+    "text": "Um zurückzukommen, brauchst du plus 100 Prozent.",
+    "szene": "balken",
+    "werte": [
+     {
+      "label": "Verlust",
+      "wert": 50,
+      "text": "50 %",
+      "ton": "schlecht"
+     },
+     {
+      "label": "Nötig",
+      "wert": 100,
+      "text": "100 %",
+      "ton": "gut"
+     }
+    ],
+    "fakt": "r"
+   }
+  ],
+  [
+   {
+    "text": "Je tiefer der Fall, desto härter der Weg zurück.",
+    "szene": "kauz",
+    "mimik": "sorge",
+    "titel": "Je tiefer, desto härter"
+   }
+  ],
+  [
+   {
+    "text": "Bei minus 20 Prozent reichen plus 25.",
+    "szene": "balken",
+    "werte": [
+     {
+      "label": "Verlust",
+      "wert": 20,
+      "text": "20 %",
+      "ton": "schlecht"
+     },
+     {
+      "label": "Nötig",
+      "wert": 25,
+      "text": "25 %",
+      "ton": "gut"
+     }
+    ],
+    "fakt": "k"
+   }
+  ],
+  [
+   {
+    "text": "In der Finanzkrise fiel der DAX",
+    "szene": "symbol",
+    "symbol": "bank",
+    "titel": "Finanzkrise"
+   },
+   {
+    "text": "um rund 55 Prozent.",
+    "szene": "zahl",
+    "wert": "−55 %",
+    "label": "DAX ab 2007",
+    "fakt": "d",
+    "ton": "schlecht",
+    "mimik": "schock"
+   }
+  ],
+  [
+   {
+    "text": "Bis zum alten Hoch dauerte es knapp 6 Jahre.",
+    "szene": "zahl",
+    "wert": "≈ 6 Jahre",
+    "label": "bis zum alten Hoch",
+    "fakt": "d",
+    "ton": "neutral",
+    "mimik": "sorge"
+   }
+  ],
+  [
+   {
+    "text": "Und was heißt das für dein Geld?",
+    "szene": "kauz",
+    "mimik": "froh",
+    "geste": "brille",
+    "titel": "Was heißt das für dein Geld?"
+   }
+  ],
+  [
+   {
+    "text": "Geld, das du bald brauchst,",
+    "szene": "karte",
+    "zeilen": [
+     "Geld, das du",
+     "bald brauchst"
+    ],
+    "mimik": "skepsis"
+   },
+   {
+    "text": "hat an der Börse ein hohes Risiko.",
+    "szene": "kauz",
+    "mimik": "sorge",
+    "titel": "Hohes Risiko"
+   }
+  ],
+  [
+   {
+    "text": "Unsere Einschätzung:",
+    "szene": "kauz",
+    "mimik": "skepsis",
+    "titel": "Einschätzung"
+   },
+   {
+    "text": "Wer viel Zeit mitbringt, könnte einen Crash eher aussitzen.",
+    "szene": "kauz",
+    "mimik": "froh",
+    "titel": "Zeit hilft"
+   }
+  ],
+  [
+   {
+    "text": "Sicher ist das aber nie.",
+    "szene": "kauz",
+    "mimik": "skepsis",
+    "nah": true
+   }
+  ],
+  [
+   {
+    "text": "Was ein Crash mit deinem Geld macht, erkläre ich im langen Video.",
+    "szene": "kauz",
+    "mimik": "froh",
+    "titel": "Mehr im langen Video"
+   }
+  ],
+  [
+   {
+    "text": "Hättest du es gewusst?",
+    "szene": "frage",
+    "zeilen": [
+     "Hättest du es",
+     "gewusst?"
+    ],
+    "mimik": "froh"
+   }
+  ],
+  [
+   {
+    "text": "Und bleib hellwach!",
+    "szene": "kauz",
+    "mimik": "froh",
+    "geste": "brille",
+    "titel": "Kauz & Kurse",
+    "nacht": true
+   }
+  ]
+ ]
+}

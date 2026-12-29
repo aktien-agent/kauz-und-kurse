@@ -8,3 +8,4 @@ Nur freigegebene Folgen dürfen veröffentlicht werden. Ändern sich Zahlen oder
 | 2026-12-26-tagesgeld | Short | freigegeben am 26.12.2026, am 27.12.2026 veröffentlicht (dnJgBSGbLFg) |
 | 2026-12-28-neujahr | Short | freigegeben und veröffentlicht am 28.12.2026 (uqnnxZmVobU) |
 | 2027-01-03-lang-boersencrash | lang | Freigabe offen, geplant 3.1.2027, 11:00 Uhr |
+| 2027-01-03-boersencrash | Short | Freigabe offen, geplant 3.1.2027, 17:00 Uhr |
