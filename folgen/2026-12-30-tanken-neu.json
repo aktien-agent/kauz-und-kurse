@@ -1,0 +1,368 @@
+{
+ "datum": "2026-12-30",
+ "titel": "Tanken bis zu 28 Cent teurer? Was ab Januar gilt",
+ "beschreibung": "An Silvester endet der Tankrabatt, der Preisdeckel kommt erst am 6. Januar. Dazu gelten strengere Klimavorgaben. Was das pro Tankfüllung ausmachen könnte und wann Tanken oft am günstigsten ist.\n\nQuellen: Zoll und Bundestag (Energiesteuer), Bundesregierung (Preisdeckel), ZDF, dpa und ADAC (12-Uhr-Regel), en2x und Bundesverband Freier Tankstellen (Schätzung zur Treibhausgasquote, 7 bis 11 Cent), ADAC (erwartet zunächst wenig Wirkung der Quote). Rechenbeispiele: eigene Rechnung, volle Weitergabe der Steuer bei sonst gleichem Preis. Preise unterscheiden sich je nach Tankstelle, ein günstiger Zeitpunkt ist nicht garantiert.\n\nMit KI erstellt, Stimme synthetisch. Allgemeine Information, keine Anlageberatung.",
+ "tags": [
+  "Tankrabatt",
+  "Spritpreise",
+  "Tanken",
+  "Spritpreisdeckel",
+  "Benzinpreis",
+  "Silvester",
+  "Geld einfach erklärt"
+ ],
+ "fakten": [
+  {
+   "id": "q",
+   "aussage": "Treibhausgasquote steigt am 1. Januar 2027 von 12 auf 17,5 Prozent. Schätzung der Verbände: en2x 8 bis 11 Cent je Liter, Bundesverband Freier Tankstellen 7 bis 10 Cent, also 7 bis 11 Cent",
+   "kernzahl": true,
+   "stand": "2026-12-30",
+   "quelle": "en2x, Tankstellenverband bft",
+   "url": "https://en2x.de/spritpreisdeckel-2027/",
+   "zweitquelle": "https://dserver.bundestag.de/btd/21/098/2109861.pdf"
+  },
+  {
+   "id": "o",
+   "aussage": "ADAC erwartet durch die höhere Quote keine große unmittelbare Wirkung, weil Firmen Guthaben aus Vorjahren nutzen können",
+   "stand": "2026-12-30",
+   "quelle": "ADAC laut infranken.de",
+   "url": "https://www.infranken.de/ratgeber/karriere-geld/spritpreise-2027-was-thg-quote-und-ende-des-tankrabatts-wirklich-kosten-art-6415847"
+  },
+  {
+   "id": "s",
+   "aussage": "16,7 Cent Steuer plus 11 Cent Quote = 27,7 Cent, bis zu rund 28 Cent je Liter. 50 Liter * 27,7 Cent = 13,85 €, bis zu rund 14 €",
+   "stand": "2026-12-30",
+   "quelle": "en2x, eigene Rechnung",
+   "url": "https://en2x.de/spritpreisdeckel-2027/"
+  },
+  {
+   "id": "c",
+   "aussage": "CO2-Preis bleibt 2027 im Korridor von 55 bis 65 Euro je Tonne wie 2026",
+   "stand": "2026-12-30",
+   "quelle": "Bundestag, ADAC",
+   "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw39-de-brennstoffemissionshandelsgesetz-1211312",
+   "zweitquelle": "https://www.adac.de/rund-ums-fahrzeug/auto-kaufen-verkaufen/kfz-steuer/co2-steuer/"
+  },
+  {
+   "id": "t",
+   "aussage": "Energiesteuer 14,04 Cent je Liter niedriger vom 1. Oktober bis 31. Dezember 2026, mit Mehrwertsteuer 14,04 * 1,19 = 16,7 Cent, rund 17 Cent (+17 Cent ab 1. Januar)",
+   "kernzahl": true,
+   "stand": "2026-12-30",
+   "quelle": "Zoll, Bundestag",
+   "url": "https://www.zoll.de/SharedDocs/Downloads/DE/Links-fuer-Inhaltseiten/Fachthemen/Verbrauchsteuern/informationen_temporaere_absenkung_energiesteuer_fuer_kraftstoff_ab_20261001.pdf",
+   "zweitquelle": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-energiesteuer-1244620"
+  },
+  {
+   "id": "r",
+   "aussage": "50 Liter * 16,7 Cent = 8,35 €, rund 8 € mehr pro Tankfüllung",
+   "stand": "2026-12-30",
+   "quelle": "Eigene Rechnung",
+   "url": "https://www.zoll.de/SharedDocs/Downloads/DE/Links-fuer-Inhaltseiten/Fachthemen/Verbrauchsteuern/informationen_temporaere_absenkung_energiesteuer_fuer_kraftstoff_ab_20261001.pdf"
+  },
+  {
+   "id": "u",
+   "aussage": "12-Uhr-Regel: Tankstellen dürfen Preise nur einmal am Tag um 12 Uhr erhöhen, senken jederzeit. Die Regel endet mit dem 31. Dezember 2026",
+   "stand": "2026-12-30",
+   "quelle": "ZDF, echo24/dpa",
+   "url": "https://www.zdfheute.de/wirtschaft/tankrabatt-spritpreisdeckel-benzin-diesel-kosten-kritik-100.html",
+   "zweitquelle": "https://www.echo24.de/welt/tankrabatt-endet-silvester-teure-luecke-vor-spritpreisdeckel-zr-94658690.html"
+  },
+  {
+   "id": "d",
+   "aussage": "Spritpreisdeckel gilt ab 6. Januar 2027, 12 Uhr. Vom 1. Januar bis dahin weder Rabatt noch Deckel. Bundesrat stimmte am 18. Dezember zu",
+   "kernzahl": true,
+   "stand": "2026-12-30",
+   "quelle": "Bundesregierung",
+   "url": "https://www.bundesregierung.de/breg-de/suche/spritpreisdeckel-beschlossen-2463468",
+   "zweitquelle": "https://www.echo24.de/welt/tankrabatt-endet-silvester-teure-luecke-vor-spritpreisdeckel-zr-94658690.html"
+  },
+  {
+   "id": "a",
+   "aussage": "An Autobahntankstellen liegt die Obergrenze 35 Cent höher",
+   "stand": "2026-12-30",
+   "quelle": "ZDF, infranken.de",
+   "url": "https://www.zdfheute.de/wirtschaft/tankrabatt-spritpreisdeckel-benzin-diesel-kosten-kritik-100.html",
+   "zweitquelle": "https://www.infranken.de/ratgeber/karriere-geld/spritpreisdeckel-start-am-6-januar-bundesrat-tankrabatt-12-uhr-regel-hoechstpreis-art-6417215"
+  }
+ ],
+ "saetze": [
+  [
+   {
+    "text": "Ist dein Tank fast leer?",
+    "szene": "symbol",
+    "symbol": "auto",
+    "titel": "Tank fast leer?"
+   },
+   {
+    "text": "Dann hör jetzt genau hin.",
+    "szene": "kauz",
+    "mimik": "schock",
+    "nah": true
+   }
+  ],
+  [
+   {
+    "text": "An Silvester um Mitternacht endet der Tankrabatt.",
+    "szene": "kauz",
+    "mimik": "sorge",
+    "titel": "Tankrabatt endet",
+    "fakt": "t"
+   }
+  ],
+  [
+   {
+    "text": "Die Steuer steigt um rund 17 Cent pro Liter.",
+    "szene": "zahl",
+    "wert": "+17 Cent",
+    "label": "pro Liter, mit Mehrwertsteuer",
+    "fakt": "t",
+    "ton": "schlecht",
+    "mimik": "schock"
+   }
+  ],
+  [
+   {
+    "text": "Bei 50 Litern",
+    "szene": "symbol",
+    "symbol": "oel",
+    "titel": "50 Liter",
+    "fakt": "r"
+   },
+   {
+    "text": "sind das rund 8 Euro mehr.",
+    "szene": "zahl",
+    "wert": "≈ 8 €",
+    "label": "mehr pro Tankfüllung",
+    "fakt": "r",
+    "ton": "schlecht",
+    "mimik": "sorge",
+    "pfeil": "auf"
+   }
+  ],
+  [
+   {
+    "text": "Und es könnte noch mehr werden.",
+    "szene": "kauz",
+    "mimik": "skepsis",
+    "nah": true
+   }
+  ],
+  [
+   {
+    "text": "Ab Januar gelten strengere Klimavorgaben für Sprit.",
+    "szene": "symbol",
+    "symbol": "fabrik",
+    "titel": "Klimavorgaben",
+    "fakt": "q"
+   }
+  ],
+  [
+   {
+    "text": "Zum Beispiel durch mehr Biosprit.",
+    "szene": "symbol",
+    "symbol": "oel",
+    "titel": "Mehr Biosprit",
+    "fakt": "q"
+   }
+  ],
+  [
+   {
+    "text": "Verbände rechnen mit 7 bis 11 Cent extra.",
+    "szene": "zahl",
+    "wert": "7–11 Cent",
+    "label": "extra pro Liter, Schätzung",
+    "fakt": "q",
+    "ton": "schlecht",
+    "mimik": "sorge",
+    "pfeil": "auf"
+   }
+  ],
+  [
+   {
+    "text": "Zusammen wären das bis zu 28 Cent pro Liter.",
+    "szene": "zahl",
+    "wert": "≈ 28 Cent",
+    "label": "pro Liter, im höchsten Fall",
+    "fakt": "s",
+    "ton": "schlecht",
+    "mimik": "schock",
+    "pfeil": "auf"
+   }
+  ],
+  [
+   {
+    "text": "Oder bis zu 14 Euro pro Tankfüllung.",
+    "szene": "zahl",
+    "wert": "≈ 14 €",
+    "label": "bei 50 Litern, im höchsten Fall",
+    "fakt": "s",
+    "ton": "schlecht",
+    "mimik": "sorge",
+    "pfeil": "auf"
+   }
+  ],
+  [
+   {
+    "text": "Der ADAC erwartet durch die Vorgaben aber erst mal wenig.",
+    "szene": "kauz",
+    "mimik": "skepsis",
+    "titel": "ADAC: erst mal wenig",
+    "fakt": "o"
+   }
+  ],
+  [
+   {
+    "text": "Der CO2-Preis|Zeh_O_zwei_Preis bleibt dagegen gleich.",
+    "szene": "kauz",
+    "mimik": "froh",
+    "titel": "CO₂-Preis bleibt",
+    "fakt": "c"
+   }
+  ],
+  [
+   {
+    "text": "Wann tankst du also am besten?",
+    "szene": "kauz",
+    "mimik": "skepsis",
+    "titel": "Wann tanken?"
+   }
+  ],
+  [
+   {
+    "text": "Noch dürfen Tankstellen nur um 12 Uhr erhöhen.",
+    "szene": "kauz",
+    "mimik": "froh",
+    "titel": "Die 12-Uhr-Regel",
+    "fakt": "u"
+   }
+  ],
+  [
+   {
+    "text": "Günstig ist es deshalb oft kurz vor 12.",
+    "szene": "karte",
+    "zeilen": [
+     "Oft günstig:",
+     "kurz vor 12 Uhr"
+    ],
+    "mimik": "froh",
+    "fakt": "u"
+   }
+  ],
+  [
+   {
+    "text": "Auch diese Regel endet an Silvester.",
+    "szene": "kauz",
+    "mimik": "sorge",
+    "titel": "Regel endet auch",
+    "fakt": "u"
+   }
+  ],
+  [
+   {
+    "text": "Am 6.|sechsten Januar kommt dafür ein Preisdeckel.",
+    "szene": "kalender",
+    "tag": "6.",
+    "monat": "Januar",
+    "fakt": "d"
+   }
+  ],
+  [
+   {
+    "text": "Bis dahin gibt es weder Rabatt noch Deckel.",
+    "szene": "kauz",
+    "mimik": "schock",
+    "titel": "Weder Rabatt noch Deckel",
+    "fakt": "d"
+   }
+  ],
+  [
+   {
+    "text": "Und ein Deckel ist kein Rabatt.",
+    "szene": "kauz",
+    "mimik": "skepsis",
+    "nah": true
+   },
+   {
+    "text": "Er begrenzt nur, wie teuer es werden darf.",
+    "szene": "kauz",
+    "mimik": "froh",
+    "titel": "Nur eine Obergrenze"
+   }
+  ],
+  [
+   {
+    "text": "An der Autobahn liegt die Grenze sogar 35 Cent höher.",
+    "szene": "zahl",
+    "wert": "+35 Cent",
+    "label": "Grenze an der Autobahn",
+    "fakt": "a",
+    "ton": "schlecht",
+    "mimik": "sorge"
+   }
+  ],
+  [
+   {
+    "text": "Und was heißt das für dein Geld?",
+    "szene": "kauz",
+    "mimik": "froh",
+    "geste": "brille",
+    "titel": "Was heißt das für dein Geld?"
+   }
+  ],
+  [
+   {
+    "text": "Musst du sowieso tanken, dann besser an Silvester vor 12 Uhr.",
+    "szene": "karte",
+    "zeilen": [
+     "Silvester,",
+     "vor 12 Uhr"
+    ],
+    "mimik": "froh",
+    "fakt": "u"
+   }
+  ],
+  [
+   {
+    "text": "Unsere Einschätzung:",
+    "szene": "kauz",
+    "mimik": "skepsis",
+    "titel": "Einschätzung"
+   },
+   {
+    "text": "Ein langer Umweg könnte die Ersparnis schnell auffressen.",
+    "szene": "kauz",
+    "mimik": "skepsis",
+    "titel": "Umweg lohnt kaum"
+   }
+  ],
+  [
+   {
+    "text": "Was kostet der Liter bei dir?",
+    "szene": "frage",
+    "zeilen": [
+     "Was kostet",
+     "der Liter?"
+    ],
+    "mimik": "froh"
+   }
+  ],
+  [
+   {
+    "text": "Schreib es in die Kommentare.",
+    "szene": "kauz",
+    "mimik": "froh",
+    "titel": "Ab in die Kommentare"
+   }
+  ],
+  [
+   {
+    "text": "Und bleib hellwach!",
+    "szene": "kauz",
+    "mimik": "froh",
+    "geste": "brille",
+    "titel": "Kauz & Kurse",
+    "nacht": true
+   }
+  ]
+ ]
+}
