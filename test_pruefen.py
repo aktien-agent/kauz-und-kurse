@@ -31,8 +31,9 @@ class Spannung(unittest.TestCase):
         for szene,d,extra in S: L.append(dict(szene=szene,start=t,**extra)); t+=d
         return spannung.messe(dict(scenes=L,duration=t))[1]
     def test_gut(self): self.assertEqual(self.plan(("kauz",2,{}),("zahl",3,{}),("symbol",3,{}),("kauz",2,{})),[])
-    def test_zahl_zu_spaet(self): self.assertTrue(any("Erste Zahl" in h for h in self.plan(("symbol",4,{}),("zahl",3,{}))))
-    def test_zahl_im_titel_zaehlt(self): self.assertEqual(self.plan(("symbol",3,{"titel":"50 Liter"}),("zahl",3,{})),[])
+    def test_fruehe_prozentzahl(self): self.assertTrue(any("Prozentzahl" in h for h in self.plan(("symbol",4,{}),("zahl",3,{"wert":"2,24 %"}))))
+    def test_frueher_eurobetrag(self): self.assertEqual(self.plan(("symbol",3,{}),("zahl",3,{"wert":"≈ 8 €"})),[])
+    def test_schluss_zu_lang(self): self.assertTrue(any("Schlussteil" in h for h in self.plan(("zahl",3,{}),("karte",2,{"titel":"Was heißt das für dein Geld?"}),*[("symbol",3,{})]*4)))
     def test_zu_viel_kauz(self): self.assertEqual(len(self.plan(("zahl",3,{}),*[("kauz",3,{})]*4)),2)
     def test_steht_zu_lange(self): self.assertTrue(any("steht" in h for h in self.plan(("zahl",6,{}),("symbol",2,{}))))
     def test_abspann_darf_stehen(self): self.assertEqual(self.plan(("zahl",3,{}),("kapitel",3,{}),("abspann",15,{})),[])

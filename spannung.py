@@ -14,7 +14,11 @@ def messe(Z):
     M=dict(erste_zahl=round(T[i],1) if i is not None else None,kauz_anteil=round(sum(x for x,s in zip(d,S) if s["szene"]=="kauz")/T[-1],2),
         laengste=round(L,1),laengste_bei=round(T[d.index(L)],1),kauz_am_stueck=m,dauer=round(T[-1],1))
     H=[]
-    if M["erste_zahl"] is None or M["erste_zahl"]>3: H.append(f"Erste Zahl oder Grafik erst bei {M['erste_zahl']} s, Ziel: höchstens 3 s")
+    pz=[round(t,1) for t,s in zip(T,S) if t<10 and "%" in str(s.get("wert") or "")+json.dumps(s.get("werte") or "")]
+    if pz and not lang: H.append(f"Prozentzahl schon bei {pz} s, Ziel: in den ersten 10 s lieber Euro und Alltag")
+    w=next((t for t,s in zip(T,S) if str(s.get("titel") or "").startswith("Was heißt das für dein Geld")),None)
+    M["schluss"]=round(T[-1]-w,1) if w is not None and not lang else None
+    if M["schluss"] and M["schluss"]>12: H.append(f"Schlussteil ab „Was heißt das für dein Geld?“ dauert {M['schluss']} s, Ziel: höchstens 12 s")
     if M["kauz_anteil"]>.4: H.append(f"Kauz allein im Bild: {M['kauz_anteil']:.0%} der Zeit, Ziel: höchstens 40 %")
     if M["laengste"]>(5 if lang else 4): H.append(f"Ein Bild steht {M['laengste']} s (bei {M['laengste_bei']} s), Ziel: höchstens {5 if lang else 4} s")
     if M["kauz_am_stueck"]>3: H.append(f"{M['kauz_am_stueck']} Kauz-Bilder nacheinander, Ziel: höchstens 3")

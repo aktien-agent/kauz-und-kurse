@@ -35,7 +35,9 @@ Metricool-Marke: blogId 8690714, Gratisplan mit 20 Beiträgen im Monat. Meldet M
 `folge.py` misst jede Folge und meldet Schwächen mit „SPANNUNG“. Das ist kein STOPP, aber vor dem Bereitstellen nachbessern. Lässt sich ein Punkt nicht sinnvoll beheben, bei der Freigabe kurz nennen. Fakten gehen immer vor Spannung, keine falschen Versprechen in Titel oder Einstieg.
 - **Das Wichtigste ist der Einstieg** (erste Erkenntnis vom 1.1.2027, drei Shorts, noch unsicher): Er spricht möglichst alle an, nicht nur eine Gruppe, und stellt eine offene Frage, die erst am Ende beantwortet wird. Dazwischen mehrere kurze, verschiedene Punkte mit Zwischenstand. Vorbild: `2026-12-28-neujahr`. Keine Füllsätze wie „Hör jetzt genau hin“.
 - Aktueller Versuch ab 4.1.2027, eine Woche lang: jeder Nachrichten-Short nach diesem Muster. Danach mit echten Zahlen prüfen.
-- Erste Zahl oder Grafik nach höchstens 3 Sekunden. Der Einstieg löst genau das ein, was der Titel verspricht.
+- In den ersten 10 Sekunden keine Prozentzahlen, sondern Euro und Alltag (belegt durch die Abbruchkurve von `2026-12-26-tagesgeld`: größter Verlust bei drei Prozentzahlen in Folge). Der Einstieg löst genau das ein, was der Titel verspricht.
+- Schluss ab „Was heißt das für dein Geld?“ höchstens 12 Sekunden: ein Tipp, ein Satz Einschätzung, eine Frage, „Und bleib hellwach!“. Der Satz „Schreib es in die Kommentare“ entfällt (beim Neujahr-Short beginnt der zweite große Verlust genau am Schlussteil).
+- Punkte, die nur einen Teil der Leute betreffen, kurz halten und nicht früh bringen.
 - Kauz allein im Bild höchstens 40 % der Zeit und höchstens dreimal nacheinander. Sonst Zahl, Balken, Symbol oder Karte zeigen.
 - Kein Bild länger als 4 Sekunden (lang: 5, Abspann ausgenommen).
 - In der Mitte eine neue Frage oder Wendung, zum Beispiel „Und es könnte noch mehr werden.“
@@ -45,12 +47,12 @@ Diese Richtwerte sind Startwerte, keine Vorgaben von YouTube.
 
 ## Aufbau (40 bis 95 Sekunden, so lang wie der Inhalt trägt)
 1. Frage, die den Zuschauer selbst betrifft. Kein Gruß, kein Logo-Vorspann.
-2. Die überraschende Zahl, dann ihr Gegenstück.
+2. Die überraschende Folge für den Alltag, möglichst in Euro statt Prozent, dann ihr Gegenstück.
 3. Rechenbeispiel in Euro.
 4. Was ist passiert und warum? Zwei bis drei Punkte.
 5. „Und was heißt das für dein Geld?“ (immer, `geste: brille`).
 6. Einordnung, als „Unsere Einschätzung:“ gekennzeichnet, mit „könnte“.
-7. Frage für die Kommentare, dann „Und bleib hellwach!“ (`geste: brille, nacht: true`).
+7. Kurze Frage an die Zuschauer, dann „Und bleib hellwach!“ (`geste: brille, nacht: true`).
 
 Kurze Sätze, du-Ansprache, etwa alle zwei Sekunden eine neue Einstellung. Keine Kauf- oder Verkaufsempfehlungen, politisch neutral, bei Leid und Krieg keine Witze.
 
