@@ -11,3 +11,4 @@ Nur freigegebene Folgen dürfen veröffentlicht werden. Ändern sich Zahlen oder
 | 2027-01-03-boersencrash | Short | freigegeben am 29.12.2026, geplant 3.1.2027, 17:00 Uhr |
 | 2026-12-30-tanken | Short | ersetzt durch 2026-12-30-tanken-neu, nicht veröffentlicht |
 | 2026-12-30-tanken-neu | Short | freigegeben und veröffentlicht am 30.12.2026 (G-ECrx_onvA) |
+| 2027-01-01-krankenkasse | Short | Freigabe offen, geplant 1.1.2027, 17:00 Uhr |

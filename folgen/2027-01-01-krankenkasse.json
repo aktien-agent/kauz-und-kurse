@@ -1,0 +1,307 @@
+{
+ "datum": "2027-01-01",
+ "titel": "Zahlst du zu viel für deine Krankenkasse?",
+ "beschreibung": "Über 200 € im Jahr kann der Unterschied zwischen günstigen und teuren Krankenkassen ausmachen. Und wer seit heute mehr zahlt, kann bis 31. Januar 2027 kündigen.\n\nQuellen: krankenkasse-guenstiger.de und krankenkassen.de (Zusatzbeiträge 2027), Stiftung Warentest (Kassen, die erhöhen oder senken, Leistungen), Verbraucherzentrale und Finanztip (Sonderkündigung), Bundesgesundheitsministerium (Wechsel). Rechenbeispiel: eigene Rechnung, Arbeitnehmer mit 3.000 € brutto, 2,59 % gegen 3,90 %, Arbeitgeber zahlt die Hälfte, vor Steuern. Die echte Ersparnis nach Steuern ist meist kleiner.\n\nMit KI erstellt, Stimme synthetisch. Allgemeine Information, keine Anlageberatung.",
+ "tags": [
+  "Krankenkasse",
+  "Zusatzbeitrag 2027",
+  "Krankenkasse wechseln",
+  "Sonderkündigungsrecht",
+  "Geld sparen",
+  "Geld einfach erklärt"
+ ],
+ "fakten": [
+  {
+   "id": "g",
+   "aussage": "Zusatzbeitrag 2027 bei bundesweit wählbaren Kassen: günstigste 2,59 % (rund 2,6 Prozent), teure Kassen 3,90 % (3,9 Prozent)",
+   "kernzahl": true,
+   "stand": "2026-12-30",
+   "quelle": "krankenkassen.de und Vergleichsportal",
+   "url": "https://www.krankenkasse-guenstiger.de/guenstigste-krankenkasse.html",
+   "zweitquelle": "https://www.krankenkassen.de/gesetzliche-krankenkassen/krankenkasse-beitrag/zusatzbeitrag/"
+  },
+  {
+   "id": "r",
+   "aussage": "3.000 € brutto * (3,90 % - 2,59 %) = 39,30 € im Monat, davon trägt der Arbeitnehmer die Hälfte: 19,65 €, rund 20 € im Monat, 235,80 € und damit rund 236 € und über 200 € im Jahr, vor Steuern",
+   "stand": "2027-01-01",
+   "quelle": "Eigene Rechnung",
+   "url": "https://www.krankenkasse-guenstiger.de/guenstigste-krankenkasse.html"
+  },
+  {
+   "id": "w",
+   "aussage": "Zum Jahreswechsel erhöhen 9 Kassen den Beitrag, 15 senken ihn, 43 bleiben stabil",
+   "kernzahl": true,
+   "stand": "2027-01-01",
+   "quelle": "Stiftung Warentest",
+   "url": "https://www.test.de/Gesetzliche-Krankenkassen-2027-Das-koennen-Sie-tun-wenn-es-teurer-wird-5898858-0/",
+   "zweitquelle": "https://www.cash-online.de/a/zusatzbeitrag-2027-diese-krankenkassen-werden-guenstiger-733977/"
+  },
+  {
+   "id": "f",
+   "aussage": "Bei Erhöhung zum 1. Januar 2027 Sonderkündigungsrecht bis 31. Januar 2027, Wechsel dann zum 1. April. Gilt auch bei weniger als 12 Monaten Mitgliedschaft",
+   "kernzahl": true,
+   "stand": "2027-01-01",
+   "quelle": "Verbraucherzentrale",
+   "url": "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/krankenversicherung/zusatzbeitrag-der-krankenkasse-sonderkuendigung-und-wechsel-moeglich-10581",
+   "zweitquelle": "https://www.finanztip.de/gkv/krankenkasse-kuendigen/"
+  },
+  {
+   "id": "b",
+   "aussage": "Ohne Erhöhung ist ein Wechsel nach 12 Monaten Mitgliedschaft möglich. Die neue Kasse übernimmt die Kündigung und darf nicht wegen Alter oder Krankheit ablehnen",
+   "stand": "2027-01-01",
+   "quelle": "Gesundheitsministerium",
+   "url": "https://www.bundesgesundheitsministerium.de/themen/krankenversicherung/online-ratgeber-krankenversicherung/krankenversicherung/wahl-und-wechsel-der-krankenkasse"
+  },
+  {
+   "id": "l",
+   "aussage": "Die meisten Leistungen sind bei allen Kassen gleich, bei Extras gibt es Unterschiede",
+   "stand": "2027-01-01",
+   "quelle": "Stiftung Warentest",
+   "url": "https://www.test.de/Gewusst-wie-Krankenkasse-wechseln-6159359-0/"
+  }
+ ],
+ "saetze": [
+  [
+   {
+    "text": "Zahlst du zu viel für deine Krankenkasse?",
+    "szene": "symbol",
+    "symbol": "pille",
+    "titel": "Zu viel bezahlt?"
+   }
+  ],
+  [
+   {
+    "text": "Der Unterschied kann über 200 Euro im Jahr ausmachen.",
+    "szene": "kauz",
+    "mimik": "schock",
+    "titel": "Über 200 € im Jahr",
+    "fakt": "r"
+   }
+  ],
+  [
+   {
+    "text": "Denn jede Kasse verlangt einen eigenen Zusatzbeitrag.",
+    "szene": "kauz",
+    "mimik": "froh",
+    "titel": "Der Zusatzbeitrag"
+   }
+  ],
+  [
+   {
+    "text": "Die günstigste bundesweite Kasse nimmt rund 2,6 Prozent.",
+    "szene": "zahl",
+    "wert": "≈ 2,6 %",
+    "label": "günstigste bundesweite Kasse",
+    "fakt": "g",
+    "ton": "gut",
+    "mimik": "froh",
+    "pfeil": "ab"
+   }
+  ],
+  [
+   {
+    "text": "Teure Kassen nehmen 3,9 Prozent.",
+    "szene": "zahl",
+    "wert": "3,9 %",
+    "label": "teure Kassen",
+    "fakt": "g",
+    "ton": "schlecht",
+    "mimik": "schock"
+   }
+  ],
+  [
+   {
+    "text": "Ein Beispiel: Du verdienst 3.000 Euro brutto.",
+    "szene": "symbol",
+    "symbol": "geld",
+    "titel": "3.000 € brutto",
+    "fakt": "r"
+   }
+  ],
+  [
+   {
+    "text": "Dann kostet dich die teure Kasse rund 20 Euro mehr im Monat.",
+    "szene": "zahl",
+    "wert": "≈ 20 €",
+    "label": "mehr im Monat, vor Steuern",
+    "fakt": "r",
+    "ton": "schlecht",
+    "mimik": "sorge",
+    "pfeil": "auf"
+   }
+  ],
+  [
+   {
+    "text": "Im Jahr sind das rund 236 Euro.",
+    "szene": "zahl",
+    "wert": "≈ 236 €",
+    "label": "mehr im Jahr, vor Steuern",
+    "fakt": "r",
+    "ton": "schlecht",
+    "mimik": "schock",
+    "pfeil": "auf"
+   }
+  ],
+  [
+   {
+    "text": "Die andere Hälfte zahlt dein Arbeitgeber.",
+    "szene": "kauz",
+    "mimik": "froh",
+    "titel": "Arbeitgeber zahlt die Hälfte",
+    "fakt": "r"
+   }
+  ],
+  [
+   {
+    "text": "Und was hat sich heute geändert?",
+    "szene": "kauz",
+    "mimik": "skepsis",
+    "titel": "Neu ab heute"
+   }
+  ],
+  [
+   {
+    "text": "Laut Stiftung Warentest erhöhen 9 Kassen, 15 senken.",
+    "szene": "balken",
+    "werte": [
+     {
+      "label": "Teurer",
+      "wert": 9,
+      "text": "9 Kassen",
+      "ton": "schlecht"
+     },
+     {
+      "label": "Günstiger",
+      "wert": 15,
+      "text": "15 Kassen",
+      "ton": "gut"
+     }
+    ],
+    "fakt": "w"
+   }
+  ],
+  [
+   {
+    "text": "Ist deine teurer geworden?",
+    "szene": "kauz",
+    "mimik": "skepsis",
+    "nah": true
+   }
+  ],
+  [
+   {
+    "text": "Dann kannst du bis zum 31.|einunddreißigsten Januar kündigen.",
+    "szene": "kalender",
+    "tag": "31.",
+    "monat": "Januar",
+    "fakt": "f"
+   }
+  ],
+  [
+   {
+    "text": "Auch wenn du noch kein Jahr dabei bist.",
+    "szene": "kauz",
+    "mimik": "froh",
+    "titel": "Auch im ersten Jahr",
+    "fakt": "f"
+   }
+  ],
+  [
+   {
+    "text": "Sonst geht ein Wechsel meist nach 12 Monaten.",
+    "szene": "kauz",
+    "mimik": "froh",
+    "titel": "Sonst: nach 12 Monaten",
+    "fakt": "b"
+   }
+  ],
+  [
+   {
+    "text": "Den Papierkram mit der alten Kasse macht die neue.",
+    "szene": "symbol",
+    "symbol": "brief",
+    "titel": "Die neue Kasse kündigt",
+    "fakt": "b"
+   }
+  ],
+  [
+   {
+    "text": "Und was heißt das für dein Geld?",
+    "szene": "kauz",
+    "mimik": "froh",
+    "geste": "brille",
+    "titel": "Was heißt das für dein Geld?"
+   }
+  ],
+  [
+   {
+    "text": "Schau nach, welchen Zusatzbeitrag deine Kasse jetzt nimmt.",
+    "szene": "karte",
+    "zeilen": [
+     "Zusatzbeitrag",
+     "nachsehen"
+    ],
+    "mimik": "froh"
+   }
+  ],
+  [
+   {
+    "text": "Die meisten Leistungen sind überall gleich.",
+    "szene": "kauz",
+    "mimik": "froh",
+    "titel": "Meist gleiche Leistungen",
+    "fakt": "l"
+   },
+   {
+    "text": "Bei Extras gibt es aber Unterschiede.",
+    "szene": "kauz",
+    "mimik": "skepsis",
+    "titel": "Extras vergleichen",
+    "fakt": "l"
+   }
+  ],
+  [
+   {
+    "text": "Unsere Einschätzung:",
+    "szene": "kauz",
+    "mimik": "skepsis",
+    "titel": "Einschätzung"
+   },
+   {
+    "text": "Ein Vergleich könnte sich lohnen, aber nicht nur nach dem Preis.",
+    "szene": "kauz",
+    "mimik": "skepsis",
+    "titel": "Nicht nur der Preis zählt"
+   }
+  ],
+  [
+   {
+    "text": "Wie viel nimmt deine Kasse?",
+    "szene": "frage",
+    "zeilen": [
+     "Deine Kasse?",
+     "? %"
+    ],
+    "mimik": "froh"
+   }
+  ],
+  [
+   {
+    "text": "Schreib es in die Kommentare.",
+    "szene": "kauz",
+    "mimik": "froh",
+    "titel": "Ab in die Kommentare"
+   }
+  ],
+  [
+   {
+    "text": "Und bleib hellwach!",
+    "szene": "kauz",
+    "mimik": "froh",
+    "geste": "brille",
+    "titel": "Kauz & Kurse",
+    "nacht": true
+   }
+  ]
+ ]
+}
