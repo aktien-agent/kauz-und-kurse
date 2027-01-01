@@ -12,4 +12,4 @@ Nur freigegebene Folgen dürfen veröffentlicht werden. Ändern sich Zahlen oder
 | 2026-12-30-tanken | Short | ersetzt durch 2026-12-30-tanken-neu, nicht veröffentlicht |
 | 2026-12-30-tanken-neu | Short | freigegeben und veröffentlicht am 30.12.2026 (G-ECrx_onvA) |
 | 2027-01-01-krankenkasse | Short | ersetzt durch 2027-01-01-krankenkasse-neu, nicht veröffentlicht |
-| 2027-01-01-krankenkasse-neu | Short | freigegeben am 1.1.2027, geplant 1.1.2027, 17:00 Uhr |
+| 2027-01-01-krankenkasse-neu | Short | freigegeben und veröffentlicht am 1.1.2027 (ObO7y-pcmss) |
