@@ -31,6 +31,16 @@ Rhythmus seit 28.12.2026: Shorts montags, mittwochs und freitags um 17:00 Uhr, l
 
 Metricool-Marke: blogId 8690714, Gratisplan mit 20 Beiträgen im Monat. Meldet Metricool eine Grenze, Video trotzdem schicken und den Upload von Hand in YouTube Studio erklären.
 
+## Spannung: damit Zuschauer dranbleiben
+`folge.py` misst jede Folge und meldet Schwächen mit „SPANNUNG“. Das ist kein STOPP, aber vor dem Bereitstellen nachbessern. Lässt sich ein Punkt nicht sinnvoll beheben, bei der Freigabe kurz nennen. Fakten gehen immer vor Spannung, keine falschen Versprechen in Titel oder Einstieg.
+- Erste Zahl oder Grafik nach höchstens 3 Sekunden. Der Einstieg löst genau das ein, was der Titel verspricht.
+- Kauz allein im Bild höchstens 40 % der Zeit und höchstens dreimal nacheinander. Sonst Zahl, Balken, Symbol oder Karte zeigen.
+- Kein Bild länger als 4 Sekunden (lang: 5, Abspann ausgenommen).
+- In der Mitte eine neue Frage oder Wendung, zum Beispiel „Und es könnte noch mehr werden.“
+Diese Richtwerte sind Startwerte, keine Vorgaben von YouTube.
+
+**Wöchentlich auswerten (samstags):** In Metricool je Video Aufrufe und durchschnittliche Wiedergabezeit abrufen, durch die Länge teilen, Shorts nur mit Shorts vergleichen. Erst ab etwa 100 Aufrufen je Video bewerten. Schickt der Kanalbetreiber Bilder der Zuschauerbindung aus YouTube Studio, Abbrüche den Szenen in `bau/NAME/zeitplan.json` zuordnen. Dann genau eine Sache für die nächste Woche ändern und danach prüfen, ob sie geholfen hat. Kanalzahlen nicht in dieses öffentliche Repository schreiben.
+
 ## Aufbau (40 bis 95 Sekunden, so lang wie der Inhalt trägt)
 1. Frage, die den Zuschauer selbst betrifft. Kein Gruß, kein Logo-Vorspann.
 2. Die überraschende Zahl, dann ihr Gegenstück.

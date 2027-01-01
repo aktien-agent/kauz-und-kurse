@@ -1,4 +1,4 @@
-import json,copy,datetime as dt,unittest,pruefen
+import json,copy,datetime as dt,unittest,pruefen,spannung
 G=json.load(open("folgen/2026-12-26-tagesgeld.json")); H=dt.date(2026,12,26)
 class T(unittest.TestCase):
     def fehler(self,aendern):
@@ -25,4 +25,15 @@ class Lang(unittest.TestCase):
     def test_ohne_abspann(self): self.assertTrue(self.fehler(lambda F:F["kapitel"][-1]["saetze"].pop()))
     def test_zu_wenig_kapitel(self): self.assertTrue(self.fehler(lambda F:F.update(kapitel=F["kapitel"][-2:])))
     def test_lange_szene_im_short(self): self.assertTrue(any("unbekannte Szene" in e for e in pruefen.pruefe({**G,"saetze":[[self.block(Q,"rechnung")]]},H)))
+class Spannung(unittest.TestCase):
+    def plan(self,*S):
+        t=0; L=[]
+        for szene,d,extra in S: L.append(dict(szene=szene,start=t,**extra)); t+=d
+        return spannung.messe(dict(scenes=L,duration=t))[1]
+    def test_gut(self): self.assertEqual(self.plan(("kauz",2,{}),("zahl",3,{}),("symbol",3,{}),("kauz",2,{})),[])
+    def test_zahl_zu_spaet(self): self.assertTrue(any("Erste Zahl" in h for h in self.plan(("symbol",4,{}),("zahl",3,{}))))
+    def test_zahl_im_titel_zaehlt(self): self.assertEqual(self.plan(("symbol",3,{"titel":"50 Liter"}),("zahl",3,{})),[])
+    def test_zu_viel_kauz(self): self.assertEqual(len(self.plan(("zahl",3,{}),*[("kauz",3,{})]*4)),2)
+    def test_steht_zu_lange(self): self.assertTrue(any("steht" in h for h in self.plan(("zahl",6,{}),("symbol",2,{}))))
+    def test_abspann_darf_stehen(self): self.assertEqual(self.plan(("zahl",3,{}),("kapitel",3,{}),("abspann",15,{})),[])
 unittest.main()

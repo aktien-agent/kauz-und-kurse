@@ -1,7 +1,7 @@
 """Ein Befehl für eine Folge: folge.py folgen/DATEI.json  -> ausgabe/NAME/{video.mp4,titelbild.jpg,beitrag.json}
 Bricht mit Fehlercode ab, sobald eine Prüfung scheitert. Dann darf nichts veröffentlicht werden."""
 import sys,json,subprocess as sp,pathlib,shutil,datetime as dt
-import pruefen
+import pruefen,spannung
 W=pathlib.Path(__file__).parent; f=pathlib.Path(sys.argv[1]).resolve(); heute=dt.date.fromisoformat(sys.argv[2]) if len(sys.argv)>2 else None
 def stopp(x): print("STOPP:",x); sys.exit(1)
 F=json.load(open(f)); E=pruefen.pruefe(F,heute)
@@ -30,4 +30,5 @@ if lang:
     sp.run(["node",W/"bild.js",B,"--titelbild"],check=True); shutil.copy(B/"titelbild.jpg",A/"titelbild.jpg")
 else: sp.run(["ffmpeg","-y","-loglevel","error","-ss","0.7","-i",V,"-frames:v","1","-q:v","2",A/"titelbild.jpg"],check=True)
 json.dump(dict(titel=F["titel"],text=F["beschreibung"],tags=F["tags"],youtube=dict(type="video" if lang else "short",category="NEWS_POLITICS",madeForKids=False,isAiGeneratedContent=True),ton=R),open(A/"beitrag.json","w"),ensure_ascii=False,indent=1)
+SM,SH=spannung.messe(Z); print("\n".join("SPANNUNG: "+h for h in SH) or "Spannung in Ordnung")
 print("FERTIG",V,json.dumps(R,ensure_ascii=False))
