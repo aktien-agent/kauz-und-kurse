@@ -19,7 +19,7 @@ Rhythmus seit 28.12.2026: Shorts montags, mittwochs und freitags um 17:00 Uhr, l
 
 1. **Vorbereiten:** `git pull`. Fehlt der Ordner, Repository klonen und `./setup.sh` ausführen. FREIGABEN.md und die letzten fünf Skripte in `folgen/` lesen.
 2. **Thema:** Shorts beginnen mit einem frischen Nachrichten-Überblick (Welt, Wirtschaft und Notenbanken, Börse). Daraus die Nachricht nehmen, die den Geldbeutel normaler Leute am stärksten trifft. Lange Videos behandeln Fragen, nach denen Leute auch in Monaten noch suchen. Immer spürbar anders als die letzten fünf Folgen. Keine Pflicht zur Folge: Trägt kein Thema, lieber ausfallen lassen und das melden.
-3. **Recherche und Skript** nach den Regeln oben, Dateiname `JJJJ-MM-TT-thema` (lang: `JJJJ-MM-TT-lang-thema`).
+3. **Recherche und Skript** nach den Regeln oben und im Abschnitt „Spannung“, Dateiname `JJJJ-MM-TT-thema` (lang: `JJJJ-MM-TT-lang-thema`).
 4. **Bauen:** `folge.py`. Bei STOPP das Skript korrigieren, nie die Prüfung. Danach Standbilder ansehen (Überlappungen, passende Bilder, Mimik, Rechtschreibung).
 5. **Bereitstellen:** Zeile in FREIGABEN.md mit „Freigabe offen“, committen, pushen, dann `./hochladen.sh NAME`. Das Skript gibt die Links aus.
 6. **Entwurf in Metricool anlegen:** `draft: true`, `privacy: public`, geplant auf den Termin, Angaben aus beitrag.json, bei langen Videos mit `videoThumbnailUrl`. Ein Entwurf wird nicht veröffentlicht.
@@ -33,6 +33,8 @@ Metricool-Marke: blogId 8690714, Gratisplan mit 20 Beiträgen im Monat. Meldet M
 
 ## Spannung: damit Zuschauer dranbleiben
 `folge.py` misst jede Folge und meldet Schwächen mit „SPANNUNG“. Das ist kein STOPP, aber vor dem Bereitstellen nachbessern. Lässt sich ein Punkt nicht sinnvoll beheben, bei der Freigabe kurz nennen. Fakten gehen immer vor Spannung, keine falschen Versprechen in Titel oder Einstieg.
+- **Das Wichtigste ist der Einstieg** (erste Erkenntnis vom 1.1.2027, drei Shorts, noch unsicher): Er spricht möglichst alle an, nicht nur eine Gruppe, und stellt eine offene Frage, die erst am Ende beantwortet wird. Dazwischen mehrere kurze, verschiedene Punkte mit Zwischenstand. Vorbild: `2026-12-28-neujahr`. Keine Füllsätze wie „Hör jetzt genau hin“.
+- Aktueller Versuch ab 4.1.2027, eine Woche lang: jeder Nachrichten-Short nach diesem Muster. Danach mit echten Zahlen prüfen.
 - Erste Zahl oder Grafik nach höchstens 3 Sekunden. Der Einstieg löst genau das ein, was der Titel verspricht.
 - Kauz allein im Bild höchstens 40 % der Zeit und höchstens dreimal nacheinander. Sonst Zahl, Balken, Symbol oder Karte zeigen.
 - Kein Bild länger als 4 Sekunden (lang: 5, Abspann ausgenommen).
